@@ -60,7 +60,8 @@ On your own boat, the plugin outlines where to go next:
    your free inventory, otherwise a hook in green, so you know whether to go again from the hold or get on a
    hook yourself. It picks a free hook, or else the one your weakest crewmate is on (clicking a hook a
    crewmate is working sends them off to rest). It counts the hold's salvage from the last time you opened it
-   plus what your crew have brought in since; until you've opened the hold on this boat, both light. With no
+   plus what your crew have brought in since, and remembers it for each boat when you log out; on a boat
+   whose hold it has never seen open, both light until you open it. With no
    wreck in reach, the hold lights if there's salvage in it.
 5. Open the hold and close it without taking anything, and only the hook stays lit.
 6. While the hold is open, only the station shows, as soon as you take salvage out, so you can click it to
