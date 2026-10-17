@@ -6,7 +6,8 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Working on
 
-- **2.3**: other boats' crew text hidden, so a busy spot stays readable. Being tested now.
+- **2.3**: the text over every crewmate's head hidden ("Hide all crew text"), so a busy spot stays
+  readable. Being tested now.
 - **Crystal extractor**: a timer and a ready alert. Waiting until I've unlocked it myself, so I can test it
   properly.
 

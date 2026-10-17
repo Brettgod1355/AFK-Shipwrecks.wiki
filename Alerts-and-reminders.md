@@ -71,12 +71,11 @@ warning, Crew stopped, wreck in reach.
 
 ## Keeping the chat and the screen tidy
 
-**Hide crew orders in chat** (on): at a salvaging spot, your own "take control of the ... salvaging hook!" and
-"take a rest!" lines stay out of the chat box. Said anywhere else, they stay.
-
-**Hide other boats' crew text** (on) **(2.3)**: the lines over other players' crewmates ("Managed to hook some
-salvage! I'll put it in the cargo hold.") are hidden, so a busy spot stays readable. Your own crew's lines still
-show.
+**Hide all crew text** (on): at a salvaging spot, your own "take control of the ... salvaging hook!" and
+"take a rest!" lines stay out of the chat box. Said anywhere else, they stay. **(2.3)** It also hides the text over
+every crewmate's head, yours and other boats' ("Managed to hook some salvage! I'll put it in the cargo hold.",
+"Wooo wooo."), so a busy spot stays readable; the hold count still reads every line. Before 2.3 this setting is
+called "Hide crew orders in chat"; a choice you made carries over.
 
 ## Testing your setup
 
