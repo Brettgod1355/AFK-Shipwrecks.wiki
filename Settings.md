@@ -86,6 +86,8 @@ See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
 - **Flash danger on screen** *(on)*: a red DANGER notice mid-screen while it lasts.
 - **Hide crew orders in chat** *(on)*: your own "take control of the ... hook!" and "take a rest!" lines stay
   out of the chat box at a salvaging spot.
+- **Hide other boats' crew text** *(on)* **(2.3)**: the lines over other players' crewmates are hidden, so a busy
+  spot stays readable. Your own crew's lines still show. Turn off to see everyone's.
 - **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
   from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
   the way by heart.

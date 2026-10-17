@@ -69,10 +69,14 @@ warning, Crew stopped, wreck in reach.
 - **Idle logout coming:** see [Timers](Timers#idle-logout).
 - **On someone else's boat** you get one notification when their crew say the hold is full, and nothing else.
 
-## Keeping the chat tidy
+## Keeping the chat and the screen tidy
 
 **Hide crew orders in chat** (on): at a salvaging spot, your own "take control of the ... salvaging hook!" and
 "take a rest!" lines stay out of the chat box. Said anywhere else, they stay.
+
+**Hide other boats' crew text** (on) **(2.3)**: the lines over other players' crewmates ("Managed to hook some
+salvage! I'll put it in the cargo hold.") are hidden, so a busy spot stays readable. Your own crew's lines still
+show.
 
 ## Testing your setup
 
