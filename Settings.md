@@ -163,7 +163,8 @@ See [Sorting and your next step](Sorting-and-your-next-step).
   Salvaging station or Cargo hold lights only that one (pick Cargo hold if you never use the station); Off
   turns it off.
 - **Point to a hook** *(free, or the weakest crewmate's)* **(2.2)**: with nothing left to sort or deposit and a wreck
-  in reach, also light a hook. Free hooks only never points at a crewed hook; Off turns it off.
+  in reach, light a hook, unless the hold holds enough salvage to fill your free inventory (then the hold lights
+  instead). Free hooks only never points at a crewed hook; Off turns it off.
 - **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
 
 ## Say when updated

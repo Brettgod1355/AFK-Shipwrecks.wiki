@@ -42,7 +42,8 @@ reminders](Alerts-and-reminders).
 
 Your inventory gets colored boxes: deposit, alch or drop (keep is off unless you turn it on). **(2.2)** Carrying
 salvage, the salvaging station lights up on deck; once you've dropped and alched, the cargo hold lights up
-for what's left to deposit, and a hook lights up green so you can go again. See [Sorting and your next
+for what's left to deposit, and then either the hold (with enough salvage in it for a full withdraw) or a hook
+in green, so you know where to go again. See [Sorting and your next
 step](Sorting-and-your-next-step).
 
 ## Tips

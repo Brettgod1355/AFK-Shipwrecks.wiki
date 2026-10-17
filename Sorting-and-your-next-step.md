@@ -56,10 +56,12 @@ On your own boat, the plugin outlines where to go next:
    lost. Nothing lights while you're still hooking with room left.
 2. **After sorting:** drop your Drop items and alch your Alch items first. Nothing lights until you have.
 3. **Then:** the cargo hold lights up in the Deposit color for anything to deposit.
-4. **Nothing left to do:** the cargo hold stays lit if there's more salvage in it to sort, and with a wreck
-   in reach a hook lights up green as well, so you can pick: go again from the hold, or get on a hook
-   yourself. It picks a free hook, or else the one your weakest crewmate is on (clicking a hook a crewmate is
-   working sends them off to rest).
+4. **Nothing left to do:** with a wreck in reach, it lights the cargo hold if it holds enough salvage to fill
+   your free inventory, otherwise a hook in green, so you know whether to go again from the hold or get on a
+   hook yourself. It picks a free hook, or else the one your weakest crewmate is on (clicking a hook a
+   crewmate is working sends them off to rest). It counts the hold's salvage from the last time you opened it
+   plus what your crew have brought in since; until you've opened the hold on this boat, both light. With no
+   wreck in reach, the hold lights if there's salvage in it.
 5. Open the hold and close it without taking anything, and only the hook stays lit.
 6. While the hold is open, only the station shows, as soon as you take salvage out, so you can click it to
    sort without closing the hold first.
