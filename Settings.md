@@ -75,8 +75,8 @@ See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
   through quiet spells and want to know.
 - **Done sorting at the station** *(off)*: five seconds after you run out of salvage to sort, if you haven't
   clicked since. Turn on if you wander off mid-sort.
-- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder. Raise it if you
-  take your time sorting; using the hold buys a little extra anyway.
+- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not
+  **(2.2)**. Raise it if you take your time sorting; using the hold buys a little extra anyway.
 - **Repeat every** *(60 seconds)*: how often the empty-hook reminder repeats. 0 reminds once.
 - **Idle logout coming** *(on)*: before the game logs you out for idling, while you're on your own boat.
 - **Warn before logout** *(60 seconds)*: how long before. 0 never warns.
@@ -90,8 +90,9 @@ See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
 - **Flash danger on screen** *(on)*: a red DANGER notice mid-screen while it lasts.
 - **Hide crew orders in chat** *(on)*: your own "take control of the ... hook!" and "take a rest!" lines stay
   out of the chat box at a salvaging spot.
-- **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook.
-  Turn off once you know the way by heart.
+- **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
+  from the reminder on, or **(2.2)** as soon as you start sorting after leaving the hook. Turn off once you know
+  the way by heart.
 
 ## Wrecks and parking
 
