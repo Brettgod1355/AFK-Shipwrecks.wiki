@@ -63,7 +63,8 @@ On your own boat, the plugin outlines where to go next:
    plus what your crew have brought in since, and remembers it for each boat when you log out; on a boat
    whose hold it has never seen open, both light until you open it. With no
    wreck in reach, the hold lights if there's salvage in it.
-5. Open the hold and close it without taking anything, and only the hook stays lit.
+5. Open the hold and close it without taking anything, and only the hook stays lit. Once you're hooking at a
+   wreck, nothing is lit until your inventory needs emptying.
 6. While the hold is open, only the station shows, as soon as you take salvage out, so you can click it to
    sort without closing the hold first.
 
