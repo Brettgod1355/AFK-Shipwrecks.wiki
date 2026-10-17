@@ -1,0 +1,172 @@
+# Settings
+
+Every setting, in the order RuneLite shows them. Every section starts folded, so the settings open as a short
+list of headings. Can't find something? The sidebar panel's **Tips** tab has **Find a setting**.
+
+Each entry says what it does, its default, and when you might want to change it.
+
+> The names here are from **2.2**, the next update. In 2.1 the color settings are spelled "colour", "Mark
+> wrecks" has no Tile choice (its default is Hull and area), and "Highlight where salvage goes" and "Point to a
+> hook" are a single "Highlight the cargo hold" switch.
+
+## Default notification
+
+At the very top. **How every notification in the plugin is sent**, unless an alert's own setting is off or
+set to custom with its cog. *Default: on, using RuneLite's own notification settings.*
+- Make it custom once (sound, tray popup, flash, focus) and every alert follows it.
+- Switch it off to silence every alert that isn't set to custom.
+
+## Overlay
+
+The panel at the top of the game. See [The overlay](The-overlay).
+
+- **Show overlay** *(Near wrecks)*: Near wrecks shows the timer, counter, hooks and wrecks lines only while a
+  wreck site is in view, so sailing between ports stays clear. Always aboard shows them whenever you're on
+  your boat. Alerts and banners show either way.
+- **Show timer** *(on)*: the countdown to a full hold. Turn it off if you only want the counter and status;
+  lines like "Waiting for a wreck" stay.
+- **Show clock time** *(on)*: also show the time of day the hold will be full.
+- **Clock format** *(12-hour)*: 6:25 PM or 18:25.
+- **Show cargo counter** *(on)*: used and total cargo slots.
+- **Counter shows** *(used of total)*: 154/160, 6 left, or 96%. Slots left is handy when you deposit by
+  hand and want to know how much room is left.
+- **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the counter's format, colored
+  green to red as it fills. Turn it off if you'd rather keep the deck clean.
+- **Show hooks line** *(on)*: who's on each hook.
+- **Show wrecks line** *(on)*: how many wrecks are in reach and how long the longest has left.
+- **Text size** *(150%)*: 100% is RuneLite's normal overlay size. Lower it on a small screen.
+- **Countdown infobox** *(off)*: the time to a full hold as a small RuneLite infobox, hover for detail. Turn
+  it on if you hide the overlay or play with lots of other overlays.
+
+## Full hold
+
+- **Notification** *(on)*: sent when the hold is completely full. Use the cog to choose sound, tray popup,
+  screen flash and focus.
+- **Repeat every** *(0, alert once)*: send the alert again this often while the hold stays full. **(2.2)**
+  Repeats wait while your boat is moving, so sailing to the bank is quiet. Set it if you tend to miss the first one.
+- **Warn with slots left** *(5)*: an early warning this many slots before full. 0 turns it off. Raise it if
+  you like to start heading back early.
+- **Play sound** *(on)*: whether the early warning makes a sound. Off keeps it silent while the popup, flash
+  and banner still show. The full alert always follows its own setting.
+
+## Banner
+
+The big banner at the top of the game.
+
+- **Show banner** *(on)*: draw it while the hold is full or a hook needs you.
+- **Flash banner** *(on)*: pulse it. Turn off if you find the flashing distracting.
+- **Banner size** *(150%)*: 100% is RuneLite's normal overlay size.
+- **Hide banner after** *(0, stays up)*: hide it this long after the alert. 0 keeps it up until the hold has
+  space again.
+- **Full color**, **Nearly full color**, **Reminder color**: red, orange and amber by default, so you can
+  tell them apart at a glance.
+
+## Reminders
+
+See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
+
+- **Hook empty, crewmate free** *(on)*: a hook is standing empty and a crewmate aboard could work it.
+- **Your hook is idle** *(on)*: a wreck is up and only you can take the empty hook.
+- **Crew stopped: level too low** *(on)*: your Sailing level, boosted or not, dropped below the wreck's.
+- **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
+- **Flash the swap on screen** *(on)*: a SWAP CREW notice mid-screen until you swap. Turn off to get only the
+  notification.
+- **Waiting for a wreck** *(off)*: once every wreck in reach has been down ten seconds. Turn on if you AFK
+  through quiet spells and want to know.
+- **Done sorting at the station** *(off)*: five seconds after you run out of salvage to sort, if you haven't
+  clicked since. Turn on if you wander off mid-sort.
+- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder. Raise it if you
+  take your time sorting; using the hold buys a little extra anyway.
+- **Repeat every** *(60 seconds)*: how often the empty-hook reminder repeats. 0 reminds once.
+- **Idle logout coming** *(on)*: before the game logs you out for idling, while you're on your own boat.
+- **Warn before logout** *(60 seconds)*: how long before. 0 never warns.
+- **Crew stopped, wreck in reach** *(on)*: the crew stopped although a wreck is right there.
+- **A wreck rose** *(off)*: a wreck came up after you waited. Turn on if you hook yourself, since your own
+  hook won't start by itself.
+- **Boost warning** *(before and after)*: warn just before a boost drops below the wreck's level, after the
+  crew stop, or both. Sent the way "Crew stopped: level too low" is set.
+- **Danger** *(on)*: while parked at a spot on your own boat, the boat taking damage, you being hit, or
+  poison, always with a sound, at most every 30 seconds.
+- **Flash danger on screen** *(on)*: a red DANGER notice mid-screen while it lasts.
+- **Hide crew orders in chat** *(on)*: your own "take control of the ... hook!" and "take a rest!" lines stay
+  out of the chat box at a salvaging spot.
+- **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook.
+  Turn off once you know the way by heart.
+
+## Wrecks and parking
+
+See [Parking and double spots](Parking-and-double-spots).
+
+- **Mark wrecks** *(tile and area)* **(2.2)**: Tile puts a small box on the tiles the wreck stands on; Hull outlines the
+  wreck itself instead, like the game's hover outline; Area boxes the water a hook can reach it from. Up wrecks
+  in cyan (the tile or hull only when your level lets you salvage it), sunk ones in gray. Tile is lighter to
+  draw than Hull; pick Hull if you like the bigger outline, or Area or Off if the timers are enough for you.
+- **Wreck reach color** *(yellow)*: the boxes round wrecks that are up. The fill is a fainter version.
+- **Hide reach boxes once parked** *(on)*: the yellow boxes go while every hook is in a double spot, and
+  come back when you drift.
+- **Double spot boxes** *(on)*: the green boxes where one hook reaches two wreck sites.
+- **Double spot color** *(green)*: while you're not parked in them.
+- **Parked color** *(faint cyan)*: once every hook is inside.
+- **Label double spots** *(on)*: "Double spot", the hook count, and "Parked".
+- **Hide double spot boxes after** *(20 seconds)*: how long after the boat stops they go; they come back when
+  it moves. 0 keeps them on screen.
+- **Say "Parked" after hiding** *(on)*: keep "Parked in double spot" on your boat once the boxes have gone.
+- **Fill the boxes** *(on)*: shade the inside of the boxes. Off draws outlines only, so nothing on the water
+  is tinted.
+
+## Wreck tracking
+
+See [Timers](Timers#wreck-timers).
+
+- **Timers on wrecks** *(on)*: "Sinks in ≤ 1:20" on wrecks that are up, "Sunk - next ≤ 0:45" on sunk ones.
+- **Show what the plugin sees** *(off)*: a faint dashed square round the area the game has loaded. The plugin
+  only knows about wrecks inside it. Turn it on if a far set of wrecks isn't being picked up: sail toward it
+  until the square moves past it.
+
+## Salvaging worlds
+
+See [Timers](Timers#salvaging-worlds).
+
+- **Salvaging worlds** *(596, 597)*: worlds to treat as salvaging worlds. Worlds the world list labels as
+  salvaging are always included. Add any you find busy.
+- **Salvaging world tip** *(on)*: one line in chat after a long wait on an ordinary world.
+- **Salvaging world alert** *(on)*: a flashing notice mid-screen, after a quarter of a minute with no wreck up
+  off those worlds, naming the worlds to hop to. It goes when a wreck is up or you hop. Turn it off if you
+  prefer an ordinary world.
+
+## Sidebar
+
+See [The sidebar panel](The-sidebar-panel).
+
+- **Show sidebar** *(on)*: the AFK Shipwrecks panel.
+- **Show nearest docks** *(on)*: the dock you can use and the dock where your crew bank, at the top.
+- **Only docks I can use** *(on)*: only name docks whose Sailing level (unboosted) and quest you meet, and say
+  what a nearer one needs. Off names the nearest whatever it needs.
+- **Auto route when boarding** *(on)*: when you board from a dock, route to the spot marked Auto. The route
+  clears when you reach the spot or leave your boat.
+
+## Inventory sorting
+
+See [Sorting and your next step](Sorting-and-your-next-step).
+
+- **Box inventory items** *(on)*: the colored boxes on your inventory.
+- **Show boxes** *(on my boat at a salvaging spot)*: or whenever you're on your boat, or everywhere.
+- **Alch from** *(1,000 gp)*: an unmarked item that alchs for at least this gets the alch box. Raise it to
+  alch less, lower it to alch more.
+- **Keep if GE beats alch by** *(0, off)*: an item that would be alched gets the keep box instead when its
+  Grand Exchange price beats its alch value by at least this much.
+- **Shift-right-click to mark** *(on)*: the AFK Shipwrecks entry in an item's menu, while Shift is held, on
+  your own boat.
+- **Box kept items** *(off)*: draw the keep box at all. Off leaves kept items plain so the rest stand out.
+- **Keep color**, **Deposit color**, **Alch color**, **Drop color**: sage, cyan, green and red by default.
+- **Highlight where salvage goes** *(Automatic)* **(2.2)**: your next step on deck. Automatic follows the whole loop;
+  Salvaging station or Cargo hold lights only that one (pick Cargo hold if you never use the station); Off
+  turns it off.
+- **Point to a hook** *(free, or the weakest crewmate's)* **(2.2)**: with nothing left to sort or deposit and a wreck
+  in reach, also light a hook. Free hooks only never points at a crewed hook; Off turns it off.
+- **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
+
+## Say when updated
+
+At the very bottom. *Default: on.* One line in chat the first time you log in after an update, saying what's
+new.

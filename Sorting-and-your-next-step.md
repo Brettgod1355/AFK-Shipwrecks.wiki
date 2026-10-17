@@ -1,0 +1,73 @@
+# Sorting and your next step
+
+Salvaging fills your inventory with salvage and junk. AFK Shipwrecks boxes each item by what to do with it,
+and outlines where to go next on deck. It never drops, alchs or moves anything for you.
+
+## The four boxes
+
+| Box | Color | Means |
+|---|---|---|
+| Deposit | cyan | Put it in the cargo hold |
+| Alch | green | High-alch it |
+| Drop | red | Drop it |
+| Keep | sage (outline only) | Leave it; off unless you turn on **Box kept items** |
+
+## What gets a box by itself
+
+With nothing marked, only two kinds of item get a box:
+- **Cannonballs**, plain bronze to dragon, are Deposit. Never noted ones: the hold refuses them.
+- Items that **alch for 1,000 gp or more** are Alch. Change the amount with **Alch from**.
+
+Everything else gets no box, and nothing is ever Drop until you mark it. Repair kits, fish and the other
+things the hold takes are never called an alch either: the plugin knows them from the wiki's list and learns
+the game's own answer every time you open the hold.
+
+## Marking items yourself
+
+- **Shift-right-click** an item: its AFK Shipwrecks entry opens to Keep, Deposit, Alch, Drop and Unmark.
+  Only on your own boat (anywhere, if the boxes are set to show everywhere). These menu entries send nothing
+  to the game.
+- Or add an item by name in the sidebar panel's **Sorting** tab, and take marks off there with the ×.
+- Marking an item Alch yourself boxes it whatever its alch value; the threshold only decides for items you
+  haven't marked.
+- **Add suggested drops** in the Sorting tab adds 74 items most players drop (logs, planks, nails, bars, low
+  runes, raw fish, fishing gear, seeds, uncut gems, seaweed, rings and the like; none alchs for 1,000 gp or
+  more) as your own marks, after asking. Anything you already put in a list is left alone.
+- The default cannonballs are listed under Deposit with an × too; remove one and marking it Deposit again
+  brings it back.
+
+Your marks are shared across your characters.
+
+## While the cargo hold is open
+
+Only the Deposit boxes show, in the inventory panel beside the hold, so what to deposit stands out right
+where you deposit it. The salvage inside the hold gets a box too, so it's easy to find among the cannonballs
+and kits. **(2.2)** Take salvage out and the salvaging station lights up straight away, so you can click it to
+sort without closing the hold first.
+
+## Your next step on deck
+
+**(2.2)** This comes with 2.2; in 2.1 only the cargo hold lights up ("Highlight the cargo hold").
+
+On your own boat, the plugin outlines where to go next:
+
+1. **Carrying salvage:** the salvaging station gets an amber outline (the cargo hold, if your boat has no
+   station yet). It gets brighter once your inventory is full off the hook, since hooked salvage is being
+   lost. Nothing lights while you're still hooking with room left.
+2. **After sorting:** drop your Drop items and alch your Alch items first. Nothing lights until you have.
+3. **Then:** the cargo hold lights up in the Deposit color for anything to deposit.
+4. **Nothing left to do:** the cargo hold stays lit if there's more salvage in it to sort, and with a wreck
+   in reach a hook lights up green as well, so you can pick: go again from the hold, or get on a hook
+   yourself. It picks a free hook, or else the one your weakest crewmate is on (clicking a hook a crewmate is
+   working sends them off to rest).
+5. Open the hold and close it without taking anything, and only the hook stays lit.
+6. While the hold is open, only the station shows, as soon as you take salvage out, so you can click it to
+   sort without closing the hold first.
+
+Keep boxes never hold a step back. It's all just outlines; you do every click.
+
+## Settings
+
+Inventory sorting: Box inventory items; Show boxes (where); Alch from; Keep if GE beats alch by;
+Shift-right-click to mark; Box kept items; Highlight where salvage goes; Point to a hook; Box salvage in the
+hold; the four colors. See [Settings](Settings#inventory-sorting).

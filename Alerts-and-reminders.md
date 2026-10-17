@@ -1,0 +1,78 @@
+# Alerts and reminders
+
+Every alert in AFK Shipwrecks is a normal RuneLite notification, so it can play a sound, show a tray popup,
+flash the screen or bring the client to the front: whatever you set. The **Default notification** setting at
+the top of the plugin's settings decides how they're all sent, unless an alert's own setting is off or set to
+custom with its cog. Leave it plain and RuneLite's own notification settings apply; make it custom once and
+every alert follows it.
+
+## Full hold
+
+When the hold is completely full: a notification and a big red banner at the top of the game.
+
+- **Early warning:** with 5 slots left (your number; 0 turns it off), an orange banner and a notification,
+  with or without a sound.
+- **Repeat:** off by default. Set it and the alert repeats while the hold stays full. **(2.2)** Repeats wait
+  while your boat is moving, so sailing a full hold to the bank is quiet; they pick up a full interval after you stop.
+
+**Settings:** Full hold (all four); Banner (show, flash, size, how long, colors).
+
+## Hook reminders
+
+- **Hook empty, crewmate free.** You stepped off a hook to sort and didn't hand it over. After a short grace
+  period (10 seconds by default; using the cargo hold buys a little more, settling in to sort shortens it):
+  "A salvaging hook is empty. Assign a crewmate to it." Repeats every 60 seconds until you do.
+- **Where to click.** With that reminder, a flashing green box marks each click in turn: the Sailing tab,
+  Facilities, the empty hook's Assign button, then the free crewmate with the most deckhandiness for that
+  hook (and the scrollbar or Back when that's in the way). Boxes only; every click is yours.
+- **Your hook is idle.** A wreck is up, a hook is empty and only you can take it (no crewmate aboard has
+  enough deckhandiness), for example after the wreck you were on sank. Unlike your crew, you don't start
+  again by yourself.
+
+These only fire at a salvaging spot, with a wreck site, up or sunk, within reach of your hooks. An empty hook
+on the way there, or at a dock beside the spots, is your business.
+
+**Settings:** Reminders → Hook empty, crewmate free; Show where to click for an empty hook; Your hook is idle;
+Grace period; Repeat every.
+
+## Crew reminders
+
+- **Better crewmate free.** A crewmate with more deckhandiness is idle while a weaker one works a hook. Once
+  the pair has stood ten seconds it says who to swap, and a flashing "SWAP CREW" notice (and a Swap line on
+  the overlay) stays until you do. Only when every hook is manned; an empty hook comes first.
+- **Crew stopped: level too low.** Your Sailing level, boosted or not, dropped below what the wreck needs.
+- **Boost warning.** Before a boost wears off below the wreck's level, after the crew stop, or both (both by
+  default). Sent the same way as "Crew stopped: level too low".
+- **Crew stopped, wreck in reach.** The crew stopped bringing salvage in although a wreck they can work is
+  right there. The game shows nothing for this; nudging the boat or assigning them again usually starts them.
+
+**Settings:** Reminders → Better crewmate free, Flash the swap on screen, Crew stopped: level too low, Boost
+warning, Crew stopped, wreck in reach.
+
+## Wrecks
+
+- **Waiting for a wreck** (off by default): once every wreck in reach has been down ten seconds, with the
+  latest the next can rise when that's known.
+- **A wreck rose** (off by default): a wreck came up in reach after you waited. Your crew start on it by
+  themselves; your own hook doesn't.
+- **Salvaging world alert:** see [Timers](Timers#salvaging-worlds).
+
+## Everything else
+
+- **Danger** (on, always with a sound): while you're parked at a salvaging spot on your own boat, the boat
+  taking damage, you being hit, or poison. At most once every 30 seconds. A red DANGER notice flashes
+  mid-screen too, for ten seconds after the last hit or until a poison is cured.
+- **Done sorting at the station** (off by default): five seconds after the game says you've no more salvage to
+  sort, unless you've clicked anything since. For when you've wandered off.
+- **Idle logout coming:** see [Timers](Timers#idle-logout).
+- **On someone else's boat** you get one notification when their crew say the hold is full, and nothing else.
+
+## Keeping the chat tidy
+
+**Hide crew orders in chat** (on): at a salvaging spot, your own "take control of the ... salvaging hook!" and
+"take a rest!" lines stay out of the chat box. Said anywhere else, they stay.
+
+## Testing your setup
+
+The sidebar panel's **Test alert** button fires the full-hold notification and banner, so you can check the
+sound and popup without waiting for a full hold.
