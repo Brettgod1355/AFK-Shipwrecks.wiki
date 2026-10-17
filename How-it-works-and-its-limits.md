@@ -14,17 +14,17 @@ tally:
   only says "Wooo", is counted);
 - your own deposits and withdrawals, from your inventory changing.
 
-The tally is remembered per boat, and from 2.2 the hold's size too, so the counter has its total as soon as you
+The tally is remembered per boat, along with the hold's size, so the counter has its total as soon as you
 log in.
 Opening the hold resyncs it instantly. If the tally ever says full but the crew keep bringing salvage in, the
 overlay says the tally has drifted and asks you to open the hold.
 
 While a window is open (the cargo hold, the bank, a level-up message you haven't closed), the game holds the
 crew's XP back and pays it in one lump when you close it ("You gain some experience by watching your crew
-work."). **(2.2)** The lump no longer counts again the salvage already counted from crew lines while it was
-held back, and a sort at the station that happens to land on the ghost's wail is no longer taken for his
-salvage. Both used to leave the count one or a few high until you opened the hold. Opening the hold in the very
-second a salvage lands can still show it one higher than the count for a moment; the hold's own number wins.
+work."). The lump doesn't count again the salvage already counted from crew lines while it was held back,
+and a sort at the station that happens to land on the ghost's wail isn't taken for his salvage (before 2.2,
+both could leave the count one or a few high until you opened the hold). Opening the hold in the very second
+a salvage lands can still show it one higher than the count for a moment; the hold's own number wins.
 
 ## 2. The rate
 

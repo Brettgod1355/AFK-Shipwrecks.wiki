@@ -55,7 +55,7 @@ it, plus **Add suggested drops**. See [Sorting and your next step](Sorting-and-y
 
 ## Tips
 
-**(2.2)** At the top, **Full guide on the wiki** opens this wiki in your browser.
+At the top, **Full guide on the wiki** opens this wiki in your browser.
 
 Then **Find a setting**: type a word and it lists the matching settings and which section each is in.
 Then short explanations of the boxes, the buttons and the rest.

@@ -12,7 +12,7 @@ When the hold is completely full: a notification and a big red banner at the top
 
 - **Early warning:** with 5 slots left (your number; 0 turns it off), an orange banner and a notification,
   with or without a sound.
-- **Repeat:** off by default. Set it and the alert repeats while the hold stays full. **(2.2)** Repeats wait
+- **Repeat:** off by default. Set it and the alert repeats while the hold stays full. Repeats wait
   while your boat is moving, so sailing a full hold to the bank is quiet; they pick up a full interval after you stop.
 
 **Settings:** Full hold (all four); Banner (show, flash, size, how long, colors).
@@ -21,11 +21,10 @@ When the hold is completely full: a notification and a big red banner at the top
 
 - **Hook empty, crewmate free.** You stepped off a hook to sort and didn't hand it over. After the grace
   period (10 seconds by default; using the cargo hold buys a little more): "A salvaging hook is empty. Assign a
-  crewmate to it." Repeats every 60 seconds until you do. **(2.2)** The grace is always the one you set; in 2.1,
-  starting to sort cut it to 3 seconds.
+  crewmate to it." Repeats every 60 seconds until you do. The grace is always the one you set, sorting or not.
 - **Where to click.** With that reminder, a flashing green box marks each click in turn: the Sailing tab,
   Facilities, the empty hook's Assign button, then the free crewmate with the most deckhandiness for that
-  hook (and the scrollbar or Back when that's in the way). Boxes only; every click is yours. **(2.2)** The boxes
+  hook (and the scrollbar or Back when that's in the way). Boxes only; every click is yours. The boxes
   start as soon as you've left the hook and started sorting, without waiting for the reminder; the reminder
   itself still waits the grace, in case you forget.
 - **Your hook is idle.** A wreck is up, a hook is empty and only you can take it (no crewmate aboard has

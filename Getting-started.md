@@ -18,7 +18,7 @@ the route drawn every time you board from a dock.
 
 When you're on your boat, open the cargo hold once. The game only sends what's in the hold while it's open,
 so this gives the plugin a real count to start from. After that it keeps count by itself, and remembers each
-boat's count between logins (**2.2**: its size too).
+boat's count and hold size between logins.
 
 ## 4. Park in a double spot
 
@@ -40,7 +40,7 @@ reminders](Alerts-and-reminders).
 
 ## 7. Sort and empty
 
-Your inventory gets colored boxes: deposit, alch or drop (keep is off unless you turn it on). **(2.2)** Carrying
+Your inventory gets colored boxes: deposit, alch or drop (keep is off unless you turn it on). Carrying
 salvage, the salvaging station lights up on deck; once you've dropped and alched, the cargo hold lights up
 for what's left to deposit, and then either the hold (with enough salvage in it for a full withdraw) or a hook
 in green, so you know where to go again. See [Sorting and your next

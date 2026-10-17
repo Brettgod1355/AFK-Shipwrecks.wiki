@@ -16,7 +16,7 @@ Both plugins can write the hold's count on the cargo hold itself.
 How AFK Shipwrecks keeps count between hold openings: crewmate salvage lines, the Sailing XP each crewmate
 earns (which is how Cabin Boy Jenkins, who only says "Wooo", gets counted), your own deposits and withdrawals
 including Quick-deposit on the hold itself, the crew banking the hold at a dock, and the "cargo hold is full"
-line. The count (and, from 2.2, the hold's size) is remembered per boat across logins, and opening the hold resyncs it.
+line. The count and the hold's size are remembered per boat across logins, and opening the hold resyncs it.
 I've spent a lot of time testing this against the real hold; see [How it works and its
 limits](How-it-works-and-its-limits#1-the-hold-count).
 
@@ -30,7 +30,7 @@ AFK Shipwrecks' timer and alerts use its own count either way.
 
 Both plugins outline the wrecks.
 
-**(2.2)** AFK Shipwrecks puts a small box on the tiles of each wreck within your level, cyan while it's up and gray once
+AFK Shipwrecks puts a small box on the tiles of each wreck within your level, cyan while it's up and gray once
 it has sunk, with its timer above it. It also boxes the water each wreck can be reached from, plus green boxes
 for double spots that change color and say "Parked" once every hook is in. Once you're parked, the bigger
 boxes clear themselves away and only the small tile boxes and timers stay. See

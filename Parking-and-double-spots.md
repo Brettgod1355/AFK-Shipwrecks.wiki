@@ -29,8 +29,6 @@ neither, since the next wreck rises on the same tile. So you can park and wait.
 
 ## Wreck markers
 
-**(2.2)** The tile box comes with 2.2; until then wrecks get an outline round the hull (Hull and area).
-
 Wrecks within your level get a small box on the tiles they stand on: cyan while the wreck is up, gray once
 it has sunk. With the timer written above each one, you can tell at a glance which wrecks are up and how long
 they have, without a big outline in the way. **Mark wrecks** chooses:

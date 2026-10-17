@@ -42,12 +42,10 @@ Your marks are shared across your characters.
 
 Only the Deposit boxes show, in the inventory panel beside the hold, so what to deposit stands out right
 where you deposit it. The salvage inside the hold gets a box too, so it's easy to find among the cannonballs
-and kits. **(2.2)** Take salvage out and the salvaging station lights up straight away, so you can click it to
+and kits. Take salvage out and the salvaging station lights up straight away, so you can click it to
 sort without closing the hold first.
 
 ## Your next step on deck
-
-**(2.2)** This comes with 2.2; in 2.1 only the cargo hold lights up ("Highlight the cargo hold").
 
 On your own boat, the plugin outlines where to go next:
 

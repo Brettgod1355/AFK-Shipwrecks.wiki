@@ -3,6 +3,22 @@
 Newest first. The Plugin Hub updates the plugin for you; the first time you log in after an update, one
 line in chat says what's new.
 
+## 2.2 (October 17, 2026)
+
+- Your next step lights up on deck: the salvaging station while you carry salvage (even with the cargo hold
+  still open, as soon as you take salvage out), the hold for what's left to deposit, then either the hold or a
+  hook, depending on whether the hold has enough salvage to fill your free inventory. "Highlight where salvage
+  goes" and "Point to a hook" choose what lights.
+- A small tile box under each wreck instead of the hull outline (Hull is still a choice under "Mark wrecks").
+- Full-hold repeats wait while your boat is moving, so sailing to the bank is quiet.
+- The empty-hook reminder always waits the grace you set; the where-to-click boxes start as soon as you leave
+  the hook and start sorting.
+- A more accurate hold count: XP the game holds back while a window is open is no longer counted twice, and a
+  sort that lands on the ghost's wail is no longer taken for his salvage.
+- Each boat's hold size and salvage count are remembered at login.
+- The shift-right-click marking menu shows each list in its box color.
+- A link to this wiki at the top of the Tips tab.
+
 ## 2.1 (October 11, 2026)
 
 - Timers drawn on every wreck in view: how long it has before it sinks, or for a sunk one, when the next

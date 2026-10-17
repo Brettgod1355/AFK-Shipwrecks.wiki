@@ -5,10 +5,6 @@ list of headings. Can't find something? The sidebar panel's **Tips** tab has **F
 
 Each entry says what it does, its default, and when you might want to change it.
 
-> The names here are from **2.2**, the next update. In 2.1 the color settings are spelled "colour", "Mark
-> wrecks" has no Tile choice (its default is Hull and area), and "Highlight where salvage goes" and "Point to a
-> hook" are a single "Highlight the cargo hold" switch.
-
 ## Default notification
 
 At the very top. **How every notification in the plugin is sent**, unless an alert's own setting is off or
@@ -42,7 +38,7 @@ The panel at the top of the game. See [The overlay](The-overlay).
 
 - **Notification** *(on)*: sent when the hold is completely full. Use the cog to choose sound, tray popup,
   screen flash and focus.
-- **Repeat every** *(0, alert once)*: send the alert again this often while the hold stays full. **(2.2)**
+- **Repeat every** *(0, alert once)*: send the alert again this often while the hold stays full.
   Repeats wait while your boat is moving, so sailing to the bank is quiet. Set it if you tend to miss the first one.
 - **Warn with slots left** *(5)*: an early warning this many slots before full. 0 turns it off. Raise it if
   you like to start heading back early.
@@ -75,8 +71,8 @@ See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
   through quiet spells and want to know.
 - **Done sorting at the station** *(off)*: five seconds after you run out of salvage to sort, if you haven't
   clicked since. Turn on if you wander off mid-sort.
-- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not
-  **(2.2)**. Raise it if you take your time sorting; using the hold buys a little extra anyway.
+- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not.
+  Raise it if you take your time sorting; using the hold buys a little extra anyway.
 - **Repeat every** *(60 seconds)*: how often the empty-hook reminder repeats. 0 reminds once.
 - **Idle logout coming** *(on)*: before the game logs you out for idling, while you're on your own boat.
 - **Warn before logout** *(60 seconds)*: how long before. 0 never warns.
@@ -91,14 +87,14 @@ See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
 - **Hide crew orders in chat** *(on)*: your own "take control of the ... hook!" and "take a rest!" lines stay
   out of the chat box at a salvaging spot.
 - **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
-  from the reminder on, or **(2.2)** as soon as you start sorting after leaving the hook. Turn off once you know
+  from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
   the way by heart.
 
 ## Wrecks and parking
 
 See [Parking and double spots](Parking-and-double-spots).
 
-- **Mark wrecks** *(tile and area)* **(2.2)**: Tile puts a small box on the tiles the wreck stands on; Hull outlines the
+- **Mark wrecks** *(tile and area)*: Tile puts a small box on the tiles the wreck stands on; Hull outlines the
   wreck itself instead, like the game's hover outline; Area boxes the water a hook can reach it from. Up wrecks
   in cyan (the tile or hull only when your level lets you salvage it), sunk ones in gray. Tile is lighter to
   draw than Hull; pick Hull if you like the bigger outline, or Area or Off if the timers are enough for you.
@@ -160,10 +156,10 @@ See [Sorting and your next step](Sorting-and-your-next-step).
   your own boat.
 - **Box kept items** *(off)*: draw the keep box at all. Off leaves kept items plain so the rest stand out.
 - **Keep color**, **Deposit color**, **Alch color**, **Drop color**: sage, cyan, green and red by default.
-- **Highlight where salvage goes** *(Automatic)* **(2.2)**: your next step on deck. Automatic follows the whole loop;
+- **Highlight where salvage goes** *(Automatic)*: your next step on deck. Automatic follows the whole loop;
   Salvaging station or Cargo hold lights only that one (pick Cargo hold if you never use the station); Off
   turns it off.
-- **Point to a hook** *(free, or the weakest crewmate's)* **(2.2)**: with nothing left to sort or deposit and a wreck
+- **Point to a hook** *(free, or the weakest crewmate's)*: with nothing left to sort or deposit and a wreck
   in reach, light a hook, unless the hold holds enough salvage to fill your free inventory (then the hold lights
   instead). Free hooks only never points at a crewed hook; Off turns it off.
 - **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
