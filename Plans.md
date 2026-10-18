@@ -20,6 +20,8 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   to, is counted right.
 - **Where to click:** the green box lands on the crewmate or Assign button that's mostly in view, not on the
   scrollbar beside it.
+- **Draw markers under objects** (a setting, off to start with): the boxes on the water drawn under the boats,
+  wrecks and people instead of over them.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).
 
 ## Thinking about
