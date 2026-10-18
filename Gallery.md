@@ -5,13 +5,13 @@ sound; the videos have sound and play when you click them. Each one links to the
 
 ## Videos
 
-### The hold filling up
+### Full hold alerts
 
-https://github.com/user-attachments/assets/6f1cf6bd-e389-4eec-a42c-ddaa5d2442fa
+https://github.com/user-attachments/assets/03b0cbbf-cc82-4cd3-b50c-d2d91e217555
 
-Parked in a double spot while the crew salvage: the overlay counting down to a full hold, the early warning and the
-red full-hold banner, the countdown in the corner, then emptying the hold and the timer starting over. More in
-[Timers](Timers) and [Alerts and reminders](Alerts-and-reminders).
+The two hold alerts, about two minutes apart: the orange nearly-full banner and a screen flash as the count reaches
+200/210, then the overlay counting down the last seconds to the red full-hold banner and its flash. More in
+[Alerts and reminders](Alerts-and-reminders#full-hold) and [Timers](Timers).
 
 ### Parking
 
@@ -32,6 +32,20 @@ drops, alchs and a quick deposit, the hold has too little salvage left to fill t
 green instead. More in [Sorting and your next step](Sorting-and-your-next-step).
 
 ## Animations
+
+### Hold nearly full
+
+![The orange CARGO HOLD NEARLY FULL banner and a screen flash as the count reaches 200/210](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-nearly-full.webp)
+
+With a few slots left (5 by default), an orange banner and a screen flash, so you can head back before it's
+full. More in [Alerts and reminders](Alerts-and-reminders#full-hold).
+
+### Hold full
+
+![The nearly-full banner counting down the last seconds, then the red CARGO HOLD FULL banner at 210/210 and its flash](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-full.webp)
+
+The overlay counts down the last seconds, then the banner turns red and the screen flashes when the hold is full.
+More in [Alerts and reminders](Alerts-and-reminders#full-hold).
 
 ### The overlay appearing
 

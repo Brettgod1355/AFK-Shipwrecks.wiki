@@ -17,6 +17,10 @@ When the hold is completely full: a notification and a big red banner at the top
 
 **Settings:** Full hold (all four); Banner (show, flash, size, how long, colors).
 
+![The orange CARGO HOLD NEARLY FULL banner and a screen flash as the count reaches 200/210](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-nearly-full.webp)
+
+![The nearly-full banner counting down the last seconds, then the red CARGO HOLD FULL banner at 210/210 and its flash](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-full.webp)
+
 ## Hook reminders
 
 - **Hook empty, crewmate free.** You stepped off a hook to sort and didn't hand it over. After the grace
