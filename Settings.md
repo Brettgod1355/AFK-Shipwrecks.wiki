@@ -107,8 +107,9 @@ See [Parking and double spots](Parking-and-double-spots).
 - **Double spot color** *(green)*: while you're not parked in them.
 - **Parked color** *(faint cyan)*: once every hook is inside.
 - **Label double spots** *(on)*: "Double spot", the hook count, and "Parked".
-- **Hide double spot boxes after** *(20 seconds)*: how long after the boat stops they go; they come back when
-  it moves. 0 keeps them on screen.
+- **Hide double spot boxes after** *(10 seconds; 20 before 2.3)* **(2.3)**: how long after the boat stops they go;
+  they come back when it moves. 0 keeps them on screen. If you had the plugin before 2.3, your setting stays as it
+  was.
 - **Say "Parked" after hiding** *(on)*: keep "Parked in double spot" on your boat once the boxes have gone.
 - **Fill the boxes** *(on)*: shade the inside of the boxes. Off draws outlines only, so nothing on the water
   is tinted.

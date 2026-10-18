@@ -20,6 +20,8 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   to, is counted right.
 - **Where to click:** the green box lands on the crewmate or Assign button that's mostly in view, not on the
   scrollbar beside it.
+- **Double spot boxes hide sooner:** 10 seconds after you stop instead of 20, for new installs; if you already
+  have the plugin, your setting stays as it is.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).
 
 ## Thinking about

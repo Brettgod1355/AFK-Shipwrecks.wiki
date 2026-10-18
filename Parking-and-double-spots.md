@@ -20,8 +20,8 @@ the whole boat.
 ## Once you're parked
 
 - The yellow boxes go, to clear the view. They come back the moment you drift out.
-- 20 seconds after the boat stops, the green boxes go too (at login as well), and come back the moment the
-  boat moves.
+- 10 seconds after the boat stops (**(2.3)**; 20 before, and still 20 if you had the plugin already), the green
+  boxes go too (at login as well), and come back the moment the boat moves.
 - The words "Parked in double spot" stay in the middle of your boat while every hook is in it.
 
 ## A double spot is a place, not a moment
