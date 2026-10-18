@@ -72,7 +72,7 @@ Keep boxes never hold a step back. It's all just outlines; you do every click.
 
 ![Dropping and alching, the cargo hold lighting up, withdrawing, then the salvaging station lighting up](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/next-step-hold-station.webp)
 
-![Dropping, then a hook lighting up in green, and the highlight going once you take the hook](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/next-step-hook.webp)
+![Dropping, alching and depositing, then a hook lighting up in green because the hold hasn't enough salvage to fill your inventory](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/next-step-hook.webp)
 
 ## Settings
 
