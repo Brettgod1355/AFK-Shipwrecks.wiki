@@ -84,10 +84,10 @@ See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
 - **Danger** *(on)*: while parked at a spot on your own boat, the boat taking damage, you being hit, or
   poison, always with a sound, at most every 30 seconds.
 - **Flash danger on screen** *(on)*: a red DANGER notice mid-screen while it lasts.
-- **Hide all crew text** *(on)*: your own "take control of the ... hook!" and "take a rest!" lines stay out of
-  the chat box at a salvaging spot. **(2.3)** Also the text over every crewmate's head, yours and other boats',
-  hidden once the hold count has read it, and players' orders to their crew over their heads. Turn off to see what the crews say. Called "Hide crew orders in chat"
-  before 2.3.
+- **Hide crew text** *(At salvaging spots)* **(2.3)**: the text over every crewmate's head, yours and other boats'
+  (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
+  the chat box. **At salvaging spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
+  it was the switch "Hide crew orders in chat" (your own orders in the chat box at a spot); off stays off.
 - **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
   from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
   the way by heart.

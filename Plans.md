@@ -13,9 +13,9 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 **2.3**, being tested now:
 
-- **Hide all crew text** (the setting that was "Hide crew orders in chat"): no text over any crewmate's head,
-  yours or other boats', and no crew orders over other players, so a busy spot stays readable. Your choice
-  carries over.
+- **Hide crew text** (the setting that was "Hide crew orders in chat"): at a salvaging spot, no text over any
+  crewmate's head, yours or other boats', and no crew orders over other players, so it stays readable; or
+  everywhere you sail, or off. If you had the old setting off, it stays off.
 - **A more accurate hold count:** a Deposit-all you click away from, or drop or pick something up on the way
   to, is counted right.
 - **Where to click:** the green box lands on the crewmate or Assign button that's mostly in view, not on the
