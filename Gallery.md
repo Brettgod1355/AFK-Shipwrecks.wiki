@@ -89,6 +89,15 @@ After dropping, alching and depositing the cannonballs, the hold has too little 
 inventory, so a hook lights up in green: going on a hook yourself beats a half-empty withdraw. More in [Sorting
 and your next step](Sorting-and-your-next-step#your-next-step-on-deck).
 
+### Hook empty
+
+![The HOOK EMPTY banner and a screen flash, then green boxes leading to Cabin Boy Jenkins until he's back on the hook](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hook-empty.webp)
+
+A hook has stood empty for the grace period while a crewmate could work it: the **HOOK EMPTY** banner and a screen
+flash, then the green boxes lead through the Sailing tab, Facilities and Assign to Cabin Boy Jenkins, and the banner
+goes once he's back on. It can play a sound too, your own if you like: the cog on **Hook empty, crewmate free** in
+[Settings](Settings#reminders). More in [Alerts and reminders](Alerts-and-reminders#hook-reminders).
+
 ### Where to click for an empty hook
 
 ![Leaving the hook to sort: green boxes on the Sailing tab, Facilities, the Assign button and the best free crewmate](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/where-to-click.webp)
