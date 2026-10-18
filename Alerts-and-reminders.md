@@ -61,6 +61,8 @@ warning, Crew stopped, wreck in reach.
   themselves; your own hook doesn't.
 - **Salvaging world alert:** see [Timers](Timers#salvaging-worlds).
 
+![Waiting over three minutes for a wreck on an ordinary world: the orange NOT A SALVAGING WORLD notice, and the overlay's Tip line naming worlds 596 and 597](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/not-a-salvaging-world.webp)
+
 ## Everything else
 
 - **Danger** (on, always with a sound): while you're parked at a salvaging spot on your own boat, the boat

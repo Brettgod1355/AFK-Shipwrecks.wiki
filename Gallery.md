@@ -78,3 +78,13 @@ and your next step](Sorting-and-your-next-step#your-next-step-on-deck).
 Leaving a hook to go and sort: flashing green boxes show each click to put a crewmate on it, the Sailing tab,
 Facilities, the hook's Assign button and the best free crewmate. Every click is still yours. More in [Alerts and
 reminders](Alerts-and-reminders#hook-reminders).
+
+## Screenshots
+
+### Not a salvaging world
+
+![Waiting over three minutes for a wreck on an ordinary world: the orange NOT A SALVAGING WORLD notice, and the overlay's Tip line naming worlds 596 and 597](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/not-a-salvaging-world.webp)
+
+Waiting more than three minutes for a wreck on an ordinary world: an orange notice flashes in the middle of the
+screen, and the overlay's **Tip** line says the same. On the salvaging worlds (596 and 597) every site is worked, so
+wrecks come back sooner. More in [Timers](Timers#salvaging-worlds).
