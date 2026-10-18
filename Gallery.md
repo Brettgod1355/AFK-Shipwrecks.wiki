@@ -10,7 +10,9 @@ sound; the videos have sound and play when you click them. Each one links to the
 https://github.com/user-attachments/assets/03b0cbbf-cc82-4cd3-b50c-d2d91e217555
 
 The two hold alerts, about two minutes apart: the orange nearly-full banner and a screen flash as the count reaches
-200/210, then the overlay counting down the last seconds to the red full-hold banner and its flash. More in
+200/210, then the overlay counting down the last seconds to the red full-hold banner and its flash. Both can also
+play a sound, your own if you like: the cog on the full alert's Notification setting picks it, and the early
+warning has its own Play sound switch ([Settings](Settings#full-hold)). More in
 [Alerts and reminders](Alerts-and-reminders#full-hold) and [Timers](Timers).
 
 ### Parking
@@ -38,13 +40,15 @@ green instead. More in [Sorting and your next step](Sorting-and-your-next-step).
 ![The orange CARGO HOLD NEARLY FULL banner and a screen flash as the count reaches 200/210](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-nearly-full.webp)
 
 With a few slots left (5 by default), an orange banner and a screen flash, so you can head back before it's
-full. More in [Alerts and reminders](Alerts-and-reminders#full-hold).
+full. It can play a sound too (Play sound, in [Settings](Settings#full-hold)). More in
+[Alerts and reminders](Alerts-and-reminders#full-hold).
 
 ### Hold full
 
 ![The nearly-full banner counting down the last seconds, then the red CARGO HOLD FULL banner at 210/210 and its flash](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-full.webp)
 
 The overlay counts down the last seconds, then the banner turns red and the screen flashes when the hold is full.
+Add a sound, your own if you like, with the cog on the Notification setting in [Settings](Settings#full-hold).
 More in [Alerts and reminders](Alerts-and-reminders#full-hold).
 
 ### The overlay appearing

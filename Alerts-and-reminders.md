@@ -21,6 +21,10 @@ When the hold is completely full: a notification and a big red banner at the top
 
 ![The nearly-full banner counting down the last seconds, then the red CARGO HOLD FULL banner at 210/210 and its flash](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-full.webp)
 
+Both alerts can play a sound as well, your own if you like: the cog on the full alert's
+**Notification** setting picks it, and the early warning has its own **Play sound** switch (see
+[Settings](Settings#full-hold)).
+
 ## Hook reminders
 
 - **Hook empty, crewmate free.** You stepped off a hook to sort and didn't hand it over. After the grace
