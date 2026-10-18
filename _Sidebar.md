@@ -2,6 +2,7 @@
 
 **Start here**
 - [Getting started](Getting-started)
+- [Gallery](Gallery)
 
 **Features**
 - [Timers](Timers)

@@ -12,6 +12,8 @@ Install it from the RuneLite Plugin Hub: search for **AFK Shipwrecks**.
 
 Start with **[Getting started](Getting-started)**: your first trip, step by step.
 
+Want to see it first? The **[Gallery](Gallery)** has every video and animation in one place.
+
 ## How each part works
 
 - **[Timers](Timers)**: the countdown to a full hold, wreck timers, the next wreck, and the idle logout.
