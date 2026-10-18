@@ -113,8 +113,8 @@ See [Parking and double spots](Parking-and-double-spots).
 - **Fill the boxes** *(on)*: shade the inside of the boxes. Off draws outlines only, so nothing on the water
   is tinted.
 - **Draw markers under objects** *(off)* **(2.3)**: draw the reach, double spot and wreck tile boxes under the
-  boats, wrecks, rocks and people on the water, so nothing standing there is covered by them. Labels and timers stay
-  on top. The shapes cut out are approximate, so a little water beside a mast or wreck can lose its box too.
+  boats near the wrecks (and everyone aboard) and under the wrecks themselves. Labels and timers stay on top. The
+  shapes cut out are approximate, so a little water beside a mast or wreck can lose its box too.
 
 ## Wreck tracking
 
