@@ -11,9 +11,16 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Working on
 
-- **2.3**: the text over every crewmate's head hidden ("Hide all crew text"), so a busy spot stays
-  readable, and a more accurate hold count: a Deposit-all you click away from, or drop something on the way
-  to, is counted right. Being tested now.
+**2.3**, being tested now:
+
+- **Hide all crew text** (the setting that was "Hide crew orders in chat"): no text over any crewmate's head,
+  yours or other boats', and no crew orders over other players, so a busy spot stays readable. Your choice
+  carries over.
+- **A more accurate hold count:** a Deposit-all you click away from, or drop or pick something up on the way
+  to, is counted right.
+- **Where to click:** the green box lands on the crewmate or Assign button that's mostly in view, not on the
+  scrollbar beside it.
+- **New videos on the plugin's page**, already in the [Gallery](Gallery).
 
 ## Thinking about
 
