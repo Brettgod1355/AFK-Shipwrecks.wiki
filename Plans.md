@@ -4,13 +4,16 @@ What's coming, what I'm thinking about, and what I've decided against. Plans cha
 promise until it's in a release. Got an idea? [Open an issue](https://github.com/Brettgod1355/AFK-Shipwrecks/issues)
 or ask on [Discord](https://discord.gg/c85DK83jWx).
 
+## Planned
+
+- **Crystal extractor**: a timer, overlay and a ready alert. - I have not unlocked this yet.
+
+
 ## Working on
 
 - **2.3**: the text over every crewmate's head hidden ("Hide all crew text"), so a busy spot stays
   readable, and a more accurate hold count: a Deposit-all you click away from, or drop something on the way
   to, is counted right. Being tested now.
-- **Crystal extractor**: a timer and a ready alert. Waiting until I've unlocked it myself, so I can test it
-  properly.
 
 ## Thinking about
 
@@ -20,8 +23,6 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Decided against
 
-- **Anything that clicks or swaps menus for you.** The plugin points; you click. That keeps it within
-  Jagex's rules for third-party clients.
 - **Shared "which worlds have wrecks up" data.** It would need a server and information about other players.
 - **Its own world map markers.** RuneLite's World Map plugin already shows every salvaging spot and its
   level.
