@@ -20,8 +20,6 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   to, is counted right.
 - **Where to click:** the green box lands on the crewmate or Assign button that's mostly in view, not on the
   scrollbar beside it.
-- **Draw markers under objects** (a setting, off to start with): the boxes on the water drawn under the boats
-  and wrecks instead of over them.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).
 
 ## Thinking about
@@ -31,6 +29,9 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Decided against
 
+- **Drawing the boxes on the water under the boats and wrecks.** Overlays always draw on top of the game, so it
+  means cutting the boats' shapes out of the boxes every frame. The game only gives rough outlines, so it looked
+  blocky and cost frames; tried for 2.3 and dropped.
 - **Shared "which worlds have wrecks up" data.** It would need a server and information about other players.
 - **Its own world map markers.** RuneLite's World Map plugin already shows every salvaging spot and its
   level.
