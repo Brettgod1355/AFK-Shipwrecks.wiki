@@ -11,6 +11,8 @@ Hooks    Jenkins, Jolly Jim
 Wrecks   2 up - last sinks in ≤ 1:20
 ```
 
+![The overlay appearing at the top of the game as the boat comes into reach of a wreck site](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/overlay-appears.webp)
+
 - **Hold full in about:** the [countdown](Timers#countdown-to-a-full-hold). Always a forecast, hence "about".
   Early on it rests mostly on the published tables and firms up after about 25 salvages.
 - **at 2:32 PM:** the time of day it'll be full (12-hour or 24-hour).

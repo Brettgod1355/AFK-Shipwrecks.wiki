@@ -5,6 +5,8 @@ a **double spot**. AFK Shipwrecks draws where those are, so you don't have to gu
 
 ## The boxes
 
+![Sailing into a double spot: the reach boxes, one hook in, then both, and Parked](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/parking.webp)
+
 - **Yellow box round a wreck:** the water a hook can reach it from. It turns gray once the wreck has sunk.
 - **Green box:** where two yellow boxes overlap, so a hook parked there works both wrecks. It's labeled
   "Double spot", with how many of your hooks are in it.

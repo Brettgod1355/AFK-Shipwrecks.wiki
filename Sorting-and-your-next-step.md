@@ -38,6 +38,8 @@ the game's own answer every time you open the hold.
 
 Your marks are shared across your characters.
 
+![Shift-right-click on a plank: the AFK Shipwrecks entry opens to Keep, Deposit, Alch and Drop in their box colors; Drop puts a red box on both planks](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/mark-to-drop.webp)
+
 ## While the cargo hold is open
 
 Only the Deposit boxes show, in the inventory panel beside the hold, so what to deposit stands out right
@@ -67,6 +69,10 @@ On your own boat, the plugin outlines where to go next:
    sort without closing the hold first.
 
 Keep boxes never hold a step back. It's all just outlines; you do every click.
+
+![Dropping and alching, the cargo hold lighting up, withdrawing, then the salvaging station lighting up](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/next-step-hold-station.webp)
+
+![Dropping, then a hook lighting up in green, and the highlight going once you take the hook](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/next-step-hook.webp)
 
 ## Settings
 

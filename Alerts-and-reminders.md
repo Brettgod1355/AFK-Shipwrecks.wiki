@@ -37,6 +37,8 @@ on the way there, or at a dock beside the spots, is your business.
 **Settings:** Reminders → Hook empty, crewmate free; Show where to click for an empty hook; Your hook is idle;
 Grace period; Repeat every.
 
+![Leaving the hook to sort: green boxes on the Sailing tab, Facilities, the Assign button and the best free crewmate](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/where-to-click.webp)
+
 ## Crew reminders
 
 - **Better crewmate free.** A crewmate with more deckhandiness is idle while a weaker one works a hook. Once
