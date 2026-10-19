@@ -39,7 +39,7 @@ boxes clear themselves away and only the small tile boxes and timers stay. See
 **To show only one set of outlines:**
 - Only AFK Shipwrecks': in the Sailing plugin, *Salvaging* → turn off **Highlight Active Locations** and
   **Highlight Inactive Locations**.
-- Only the Sailing plugin's: in AFK Shipwrecks, *Wrecks and parking* → set **Mark wrecks** to *Area* (keeps
+- Only the Sailing plugin's: in AFK Shipwrecks, *Wrecks* (*Wrecks and parking* in 2.2) → set **Mark wrecks** to *Area* (keeps
   the reach boxes and double spots) or *Off*.
 
 Fewer things drawn on the water also means less for your client to draw every frame.

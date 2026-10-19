@@ -1,7 +1,8 @@
 # Settings
 
 Every setting, in the order RuneLite shows them. Every section starts folded, so the settings open as a short
-list of headings. Can't find something? The sidebar panel's **Tips** tab has **Find a setting**.
+list of headings. **(2.3)** This page shows 2.3's sections; each moved setting says where it was in 2.2. Moving a
+setting keeps its value. Can't find something? The sidebar panel's **Tips** tab has **Find a setting**.
 
 Each entry says what it does, its default, and when you might want to change it.
 
@@ -36,10 +37,11 @@ The panel at the top of the game. See [The overlay](The-overlay).
 
 ## Full hold
 
-- **Notification** *(on)*: sent when the hold is completely full. Use the cog to choose sound, tray popup,
-  screen flash and focus.
-- **Repeat every** *(0, alert once)*: send the alert again this often while the hold stays full.
-  Repeats wait while your boat is moving, so sailing to the bank is quiet. Set it if you tend to miss the first one.
+- **Full-hold notification** *(on)* **(2.3)**: sent when the hold is completely full. Use the cog to choose
+  sound, tray popup, screen flash and focus. Called "Notification" before 2.3.
+- **Repeat full-hold alert every** *(0, alert once)* **(2.3)**: send the alert again this often while the hold
+  stays full. Repeats wait while your boat is moving, so sailing to the bank is quiet. Set it if you tend to miss
+  the first one. Called "Repeat every" before 2.3.
 - **Warn with slots left** *(5)*: an early warning this many slots before full. 0 turns it off. Raise it if
   you like to start heading back early.
 - **Play sound** *(on)*: whether the early warning makes a sound. Off keeps it silent while the popup, flash
@@ -57,49 +59,55 @@ The big banner at the top of the game.
 - **Full color**, **Nearly full color**, **Reminder color**: red, orange and amber by default, so you can
   tell them apart at a glance.
 
-## Reminders
+## Crew and hooks
 
-See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
+**(2.3)** Split from Reminders in 2.3. See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
 
 - **Hook empty, crewmate free** *(on)*: a hook is standing empty and a crewmate aboard could work it.
 - **Your hook is idle** *(on)*: a wreck is up and only you can take the empty hook.
+- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not.
+  Raise it if you take your time sorting; using the hold buys a little extra anyway.
+- **Repeat hook reminder every** *(60 seconds)* **(2.3)**: how often the empty-hook reminder repeats. 0 reminds
+  once. Called "Repeat every" before 2.3.
+- **Crew stopped, wreck in reach** *(on)*: the crew stopped although a wreck is right there.
 - **Crew stopped: level too low** *(on)*: your Sailing level, boosted or not, dropped below the wreck's.
+- **Boost warning** *(before and after)*: warn just before a boost drops below the wreck's level, after the
+  crew stop, or both. Sent the way "Crew stopped: level too low" is set.
 - **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
 - **Flash the swap on screen** *(on)*: a SWAP CREW notice mid-screen until you swap. Turn off to get only the
   notification.
-- **Waiting for a wreck** *(off)*: once every wreck in reach has been down ten seconds. Turn on if you AFK
-  through quiet spells and want to know.
-- **Done sorting at the station** *(off)*: five seconds after you run out of salvage to sort, if you haven't
-  clicked since. Turn on if you wander off mid-sort.
-- **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not.
-  Raise it if you take your time sorting; using the hold buys a little extra anyway.
-- **Repeat every** *(60 seconds)*: how often the empty-hook reminder repeats. 0 reminds once.
-- **Idle logout coming** *(on)*: before the game logs you out for idling, while you're on your own boat.
-- **Warn before logout** *(60 seconds)*: how long before. 0 never warns.
-- **Crew stopped, wreck in reach** *(on)*: the crew stopped although a wreck is right there.
-- **A wreck rose** *(off)*: a wreck came up after you waited. Turn on if you hook yourself, since your own
-  hook won't start by itself.
-- **Boost warning** *(before and after)*: warn just before a boost drops below the wreck's level, after the
-  crew stop, or both. Sent the way "Crew stopped: level too low" is set.
-- **Danger** *(on)*: while parked at a spot on your own boat, the boat taking damage, you being hit, or
-  poison, always with a sound, at most every 30 seconds.
-- **Flash danger on screen** *(on)*: a red DANGER notice mid-screen while it lasts.
 - **Hide crew text** *(At salvaging spots)* **(2.3)**: the text over every crewmate's head, yours and other boats'
   (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
   the chat box. **At salvaging spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
   it was the switch "Hide crew orders in chat" (your own orders in the chat box at a spot); off stays off.
-- **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
-  from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
-  the way by heart.
 
-## Wrecks and parking
+## Reminders
 
-See [Parking and double spots](Parking-and-double-spots).
+See [Alerts and reminders](Alerts-and-reminders) and [Timers](Timers#idle-logout). Before 2.3 this section also held
+everything now under Crew and hooks, and Show where to click for an empty hook.
+
+- **Idle logout coming** *(on)*: before the game logs you out for idling, while you're on your own boat.
+- **Warn before logout** *(60 seconds)*: how long before. 0 never warns.
+- **Danger** *(on)*: while parked at a spot on your own boat, the boat taking damage, you being hit, or
+  poison, always with a sound, at most every 30 seconds.
+- **Flash danger on screen** *(on)*: a red DANGER notice mid-screen while it lasts.
+- **Waiting for a wreck** *(off)*: once every wreck in reach has been down ten seconds. Turn on if you AFK
+  through quiet spells and want to know.
+- **A wreck rose** *(off)*: a wreck came up after you waited. Turn on if you hook yourself, since your own
+  hook won't start by itself.
+- **Done sorting at the station** *(off)*: five seconds after you run out of salvage to sort, if you haven't
+  clicked since. Turn on if you wander off mid-sort.
+
+## Wrecks
+
+**(2.3)** Called "Wrecks and parking" before 2.3, when Timers on wrecks and Show what the plugin sees had their own
+"Wreck tracking" section. See [Parking and double spots](Parking-and-double-spots) and [Timers](Timers#wreck-timers).
 
 - **Mark wrecks** *(tile and area)*: Tile puts a small box on the tiles the wreck stands on; Hull outlines the
   wreck itself instead, like the game's hover outline; Area boxes the water a hook can reach it from. Up wrecks
   in cyan (the tile or hull only when your level lets you salvage it), sunk ones in gray. Tile is lighter to
   draw than Hull; pick Hull if you like the bigger outline, or Area or Off if the timers are enough for you.
+- **Timers on wrecks** *(on)*: "Sinks in ≤ 1:20" on wrecks that are up, "Sunk - next ≤ 0:45" on sunk ones.
 - **Wreck reach color** *(yellow)*: the boxes round wrecks that are up. The fill is a fainter version.
 - **Hide reach boxes once parked** *(on)*: the yellow boxes go while every hook is in a double spot, and
   come back when you drift.
@@ -113,12 +121,6 @@ See [Parking and double spots](Parking-and-double-spots).
 - **Say "Parked" after hiding** *(on)*: keep "Parked in double spot" on your boat once the boxes have gone.
 - **Fill the boxes** *(on)*: shade the inside of the boxes. Off draws outlines only, so nothing on the water
   is tinted.
-
-## Wreck tracking
-
-See [Timers](Timers#wreck-timers).
-
-- **Timers on wrecks** *(on)*: "Sinks in ≤ 1:20" on wrecks that are up, "Sunk - next ≤ 0:45" on sunk ones.
 - **Show what the plugin sees** *(off)*: a faint dashed square round the area the game has loaded. The plugin
   only knows about wrecks inside it. Turn it on if a far set of wrecks isn't being picked up: sail toward it
   until the square moves past it.
@@ -159,13 +161,23 @@ See [Sorting and your next step](Sorting-and-your-next-step).
   your own boat.
 - **Box kept items** *(off)*: draw the keep box at all. Off leaves kept items plain so the rest stand out.
 - **Keep color**, **Deposit color**, **Alch color**, **Drop color**: sage, cyan, green and red by default.
+- **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
+
+## Next step highlights
+
+**(2.3)** The outlines on your boat that show where to go next. Their own section from 2.3; before that the first two were
+under Inventory sorting and the third under Reminders. See [Sorting and your next step](Sorting-and-your-next-step).
+To turn every highlight off, set the first two to Off and switch the third off.
+
 - **Highlight where salvage goes** *(Automatic)*: your next step on deck. Automatic follows the whole loop;
   Salvaging station or Cargo hold lights only that one (pick Cargo hold if you never use the station); Off
   turns it off.
 - **Point to a hook** *(free, or the weakest crewmate's)*: with nothing left to sort or deposit and a wreck
   in reach, light a hook, unless the hold holds enough salvage to fill your free inventory (then the hold lights
   instead). Free hooks only never points at a crewed hook; Off turns it off.
-- **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
+- **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
+  from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
+  the way by heart.
 
 ## Say when updated
 

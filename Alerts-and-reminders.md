@@ -22,7 +22,7 @@ When the hold is completely full: a notification and a big red banner at the top
 ![The nearly-full banner counting down the last seconds, then the red CARGO HOLD FULL banner at 210/210 and its flash](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-full.webp)
 
 Both alerts can play a sound as well, your own if you like: the cog on the full alert's
-**Notification** setting picks it, and the early warning has its own **Play sound** switch (see
+**Full-hold notification** setting (**(2.3)**; "Notification" in 2.2) picks it, and the early warning has its own **Play sound** switch (see
 [Settings](Settings#full-hold)).
 
 ## Hook reminders
@@ -42,8 +42,9 @@ Both alerts can play a sound as well, your own if you like: the cog on the full 
 These only fire at a salvaging spot, with a wreck site, up or sunk, within reach of your hooks. An empty hook
 on the way there, or at a dock beside the spots, is your business.
 
-**Settings:** Reminders → Hook empty, crewmate free; Show where to click for an empty hook; Your hook is idle;
-Grace period; Repeat every.
+**Settings:** Crew and hooks → Hook empty, crewmate free; Your hook is idle; Grace period; Repeat hook reminder
+every. Next step highlights → Show where to click for an empty hook. **(2.3)** In 2.2 all of these are under
+Reminders, and the repeat is called "Repeat every".
 
 ![The HOOK EMPTY banner and a screen flash, then green boxes leading to Cabin Boy Jenkins until he's back on the hook](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hook-empty.webp)
 
@@ -60,8 +61,8 @@ Grace period; Repeat every.
 - **Crew stopped, wreck in reach.** The crew stopped bringing salvage in although a wreck they can work is
   right there. The game shows nothing for this; nudging the boat or assigning them again usually starts them.
 
-**Settings:** Reminders → Better crewmate free, Flash the swap on screen, Crew stopped: level too low, Boost
-warning, Crew stopped, wreck in reach.
+**Settings:** Crew and hooks → Better crewmate free, Flash the swap on screen, Crew stopped: level too low, Boost
+warning, Crew stopped, wreck in reach. **(2.3)** Under Reminders in 2.2.
 
 ## Wrecks
 

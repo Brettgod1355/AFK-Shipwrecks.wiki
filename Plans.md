@@ -22,6 +22,10 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   scrollbar beside it.
 - **Double spot boxes hide sooner:** 10 seconds after you stop instead of 20, for new installs; if you already
   have the plugin, your setting stays as it is.
+- **Tidier settings:** the hook and crew reminders get their own **Crew and hooks** section, the wreck timers join
+  **Wrecks** (was Wrecks and parking), and the station, hold and hook outlines get a **Next step highlights**
+  section, so they're easy to find and turn off. Look-alike names are clearer ("Repeat full-hold alert every",
+  "Repeat hook reminder every", "Full-hold notification"). Nothing you've set changes.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).
 
 ## Thinking about

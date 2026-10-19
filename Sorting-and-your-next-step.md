@@ -77,5 +77,10 @@ Keep boxes never hold a step back. It's all just outlines; you do every click.
 ## Settings
 
 Inventory sorting: Box inventory items; Show boxes (where); Alch from; Keep if GE beats alch by;
-Shift-right-click to mark; Box kept items; Highlight where salvage goes; Point to a hook; Box salvage in the
-hold; the four colors. See [Settings](Settings#inventory-sorting).
+Shift-right-click to mark; Box kept items; Box salvage in the hold; the four colors. See
+[Settings](Settings#inventory-sorting).
+
+Next step highlights: Highlight where salvage goes; Point to a hook; Show where to click for an empty hook. Set
+the first two to Off and switch the third off to turn every highlight off. See
+[Settings](Settings#next-step-highlights). **(2.3)** In 2.2 the first two are under Inventory sorting and the third
+under Reminders.

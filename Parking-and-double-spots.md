@@ -60,6 +60,6 @@ please [tell me](https://github.com/Brettgod1355/AFK-Shipwrecks/issues) and I'll
 
 ## Settings
 
-Wrecks and parking: Mark wrecks; Wreck reach color; Hide reach boxes once parked; Double spot boxes; Double
-spot color; Parked color; Label double spots; Hide double spot boxes after; Say "Parked" after hiding; Fill
-the boxes. See [Settings](Settings#wrecks-and-parking).
+Wrecks: Mark wrecks; Wreck reach color; Hide reach boxes once parked; Double spot boxes; Double spot color;
+Parked color; Label double spots; Hide double spot boxes after; Say "Parked" after hiding; Fill the boxes. See
+[Settings](Settings#wrecks). **(2.3)** The section is called "Wrecks and parking" in 2.2.
