@@ -1,8 +1,8 @@
 # Settings
 
 Every setting, in the order RuneLite shows them. Every section starts folded, so the settings open as a short
-list of headings. **(2.3)** This page shows 2.3's sections; each moved setting says where it was in 2.2. Moving a
-setting keeps its value. Can't find something? The sidebar panel's **Tips** tab has **Find a setting**.
+list of headings. A setting moved or renamed in 2.3 says what it was called; moving or renaming one keeps its
+value. Can't find something? The sidebar panel's **Tips** tab has **Find a setting**.
 
 Each entry says what it does, its default, and when you might want to change it.
 
@@ -22,7 +22,7 @@ The panel at the top of the game. See [The overlay](The-overlay).
   your boat. Alerts and banners show either way.
 - **Show timer** *(on)*: the countdown to a full hold. Turn it off if you only want the counter and status;
   lines like "Waiting for a wreck" stay.
-- **Show clock time** *(off; on before 2.3)* **(2.3)**: also show the time of day the hold will be full. If you
+- **Show clock time** *(off; on before 2.3)*: also show the time of day the hold will be full. If you
   had the plugin before 2.3, your setting stays as it was.
 - **Clock format** *(12-hour)*: 6:25 PM or 18:25.
 - **Show cargo counter** *(on)*: used and total cargo slots.
@@ -30,19 +30,19 @@ The panel at the top of the game. See [The overlay](The-overlay).
   hand and want to know how much room is left.
 - **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the counter's format, colored
   green to red as it fills. Turn it off if you'd rather keep the deck clean.
-- **Show hooks line** *(off; on before 2.3)* **(2.3)**: who's on each hook. If you had the plugin before 2.3,
+- **Show hooks line** *(off; on before 2.3)*: who's on each hook. If you had the plugin before 2.3,
   your setting stays as it was.
 - **Show wrecks line** *(on)*: how many wrecks are in reach and how long the longest has left.
-- **Text size** *(100%; 150% before 2.3)* **(2.3)**: 100% is RuneLite's normal overlay size. Raise it on a
+- **Text size** *(100%; 150% before 2.3)*: 100% is RuneLite's normal overlay size. Raise it on a
   big screen. If you had the plugin before 2.3, your setting stays as it was.
 - **Countdown infobox** *(off)*: the time to a full hold as a small RuneLite infobox, hover for detail. Turn
   it on if you hide the overlay or play with lots of other overlays.
 
 ## Full hold
 
-- **Full-hold notification** *(on)* **(2.3)**: sent when the hold is completely full. Use the cog to choose
+- **Full-hold notification** *(on)*: sent when the hold is completely full. Use the cog to choose
   sound, tray popup, screen flash and focus. Called "Notification" before 2.3.
-- **Repeat alert every** *(0, alert once)* **(2.3)**: send the alert again this often while the hold
+- **Repeat alert every** *(0, alert once)*: send the alert again this often while the hold
   stays full. Repeats wait while your boat is moving, so sailing to the bank is quiet. Set it if you tend to miss
   the first one. Called "Repeat every" before 2.3.
 - **Warn with slots left** *(5)*: an early warning this many slots before full. 0 turns it off. Raise it if
@@ -64,24 +64,24 @@ The big banner at the top of the game.
 
 ## Crew and hooks
 
-**(2.3)** Split from Reminders in 2.3. See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
+Split from Reminders in 2.3. See [Alerts and reminders](Alerts-and-reminders) for how each one behaves.
 
 - **Hook empty, crewmate free** *(on)*: a hook is standing empty and a crewmate aboard could work it.
 - **Your hook is idle** *(on)*: a wreck is up and only you can take the empty hook.
 - **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not.
   Raise it if you take your time sorting; using the hold buys a little extra anyway.
-- **Remind again every** *(60 seconds)* **(2.3)**: how often the empty-hook reminder repeats. 0 reminds
+- **Remind again every** *(60 seconds)*: how often the empty-hook reminder repeats. 0 reminds
   once. Called "Repeat every" before 2.3.
-- **Crew stopped at a wreck** *(on)* **(2.3)**: the crew stopped although a wreck is right there. Called "Crew
+- **Crew stopped at a wreck** *(on)*: the crew stopped although a wreck is right there. Called "Crew
   stopped, wreck in reach" before 2.3.
 - **Crew stopped: level too low** *(on)*: your Sailing level, boosted or not, dropped below the wreck's.
 - **Boost warning** *(Both)*: warn just before a boost drops below the wreck's level (**Before it ends**), after
-  the crew stop (**After crew stop**), or **Both**. Sent the way "Crew stopped: level too low" is set. **(2.3)**
-  The choices are shorter names for the same three.
+  the crew stop (**After crew stop**), or **Both**. Sent the way "Crew stopped: level too low" is set.
+  Before 2.3 the choices had longer names.
 - **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
-- **Flash the swap on screen** *(off; on before 2.3)* **(2.3)**: a SWAP CREW notice mid-screen until you swap.
+- **Flash the swap on screen** *(off; on before 2.3)*: a SWAP CREW notice mid-screen until you swap.
   Off gives only the notification. If you had the plugin before 2.3, your setting stays as it was.
-- **Hide crew text** *(Salvage spots)* **(2.3)**: the text over every crewmate's head, yours and other boats'
+- **Hide crew text** *(Salvage spots)*: the text over every crewmate's head, yours and other boats'
   (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
   the chat box. At **Salvage spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
   it was the switch "Hide crew orders in chat" (your own orders in the chat box at a spot); off stays off.
@@ -105,7 +105,7 @@ everything now under Crew and hooks, and Empty hook crew highlight.
 
 ## Wrecks
 
-**(2.3)** Called "Wrecks and parking" before 2.3, when Timers on wrecks and Show what the plugin sees had their own
+Called "Wrecks and parking" before 2.3, when Timers on wrecks and Show what the plugin sees had their own
 "Wreck tracking" section. See [Parking and double spots](Parking-and-double-spots) and [Timers](Timers#wreck-timers).
 
 - **Mark wrecks** *(tile and area)*: Tile puts a small box on the tiles the wreck stands on; Hull outlines the
@@ -120,7 +120,7 @@ everything now under Crew and hooks, and Empty hook crew highlight.
 - **Double spot color** *(green)*: while you're not parked in them.
 - **Parked color** *(faint cyan)*: once every hook is inside.
 - **Label double spots** *(on)*: "Double spot", the hook count, and "Parked".
-- **Hide doubles after** *(10 seconds; 20 before 2.3)* **(2.3)**: how long after the boat stops they go;
+- **Hide doubles after** *(10 seconds; 20 before 2.3)*: how long after the boat stops they go;
   they come back when it moves. 0 keeps them on screen. If you had the plugin before 2.3, your setting stays as it
   was. Called "Hide double spot boxes after" before 2.3.
 - **Say "Parked" after hiding** *(on)*: keep "Parked in double spot" on your boat once the boxes have gone.
@@ -137,7 +137,7 @@ See [Timers](Timers#salvaging-worlds).
 - **Salvaging worlds** *(596, 597)*: worlds to treat as salvaging worlds. Worlds the world list labels as
   salvaging are always included. Add any you find busy.
 - **Salvaging world tip** *(on)*: one line in chat after a long wait on an ordinary world.
-- **Salvaging world alert** *(off; on before 2.3)* **(2.3)**: a flashing notice mid-screen, after a quarter of a
+- **Salvaging world alert** *(off; on before 2.3)*: a flashing notice mid-screen, after a quarter of a
   minute with no wreck up off those worlds, naming the worlds to hop to. It goes when a wreck is up or you hop.
   Turn it on if you want more than the tip. If you had the plugin before 2.3, your setting stays as it was.
 
@@ -161,7 +161,7 @@ See [Sorting and your next step](Sorting-and-your-next-step).
   boat, or **Everywhere**.
 - **Alch from** *(1,000 gp)*: an unmarked item that alchs for at least this gets the alch box. Raise it to
   alch less, lower it to alch more.
-- **GE beats alch by** *(0, off)* **(2.3)**: an item that would be alched gets the keep box instead when its
+- **GE beats alch by** *(0, off)*: an item that would be alched gets the keep box instead when its
   Grand Exchange price beats its alch value by at least this much. Called "Keep if GE beats alch by" before 2.3.
 - **Shift-right-click to mark** *(on)*: the AFK Shipwrecks entry in an item's menu, while Shift is held, on
   your own boat.
@@ -171,7 +171,7 @@ See [Sorting and your next step](Sorting-and-your-next-step).
 
 ## Next step highlights
 
-**(2.3)** The outlines on your boat that show where to go next. Their own section from 2.3; before that the first two were
+The outlines on your boat that show where to go next. Their own section from 2.3; before that the first two were
 under Inventory sorting and the third under Reminders. See [Sorting and your next step](Sorting-and-your-next-step).
 To turn every highlight off, set the first two to Off and switch the third off.
 

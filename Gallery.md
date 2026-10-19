@@ -96,7 +96,7 @@ and your next step](Sorting-and-your-next-step#your-next-step-on-deck).
 A hook has stood empty for the grace period while a crewmate could work it: the **HOOK EMPTY** banner and a screen
 flash, then the green boxes lead through the Sailing tab, Facilities and Assign to Cabin Boy Jenkins, and the banner
 goes once he's back on. It can play a sound too, your own if you like: the cog on **Hook empty, crewmate free** in
-[Settings](Settings#crew-and-hooks) (Crew and hooks **(2.3)**; Reminders in 2.2). More in [Alerts and reminders](Alerts-and-reminders#hook-reminders).
+[Settings](Settings#crew-and-hooks) (Crew and hooks). More in [Alerts and reminders](Alerts-and-reminders#hook-reminders).
 
 ### Where to click for an empty hook
 

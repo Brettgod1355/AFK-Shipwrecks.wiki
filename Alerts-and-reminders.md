@@ -22,7 +22,7 @@ When the hold is completely full: a notification and a big red banner at the top
 ![The nearly-full banner counting down the last seconds, then the red CARGO HOLD FULL banner at 210/210 and its flash](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hold-full.webp)
 
 Both alerts can play a sound as well, your own if you like: the cog on the full alert's
-**Full-hold notification** setting (**(2.3)**; "Notification" in 2.2) picks it, and the early warning has its own **Play sound** switch (see
+**Full-hold notification** setting (called "Notification" before 2.3) picks it, and the early warning has its own **Play sound** switch (see
 [Settings](Settings#full-hold)).
 
 ## Hook reminders
@@ -44,8 +44,7 @@ These only fire at a salvaging spot, with a wreck site, up or sunk, within reach
 on the way there, or at a dock beside the spots, is your business.
 
 **Settings:** Crew and hooks → Hook empty, crewmate free; Your hook is idle; Grace period; Remind again
-every. Next step highlights → Empty hook crew highlight. **(2.3)** In 2.2 all of these are under
-Reminders, the repeat is called "Repeat every" and the highlight "Show where to click for an empty hook".
+every. Next step highlights → Empty hook crew highlight.
 
 ![The HOOK EMPTY banner and a screen flash, then green boxes leading to Cabin Boy Jenkins until he's back on the hook](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hook-empty.webp)
 
@@ -55,8 +54,8 @@ Reminders, the repeat is called "Repeat every" and the highlight "Show where to 
 
 - **Better crewmate free.** A crewmate with more deckhandiness is idle while a weaker one works a hook. Once
   the pair has stood ten seconds it says who to swap, and a Swap line on the overlay stays until you do. With
-  **Flash the swap on screen** on, a flashing "SWAP CREW" notice stays too (on by default before 2.3; off for new
-  installs from **(2.3)**). Only when every hook is manned; an empty hook comes first.
+  **Flash the swap on screen** on, a flashing "SWAP CREW" notice stays too (off for new installs since 2.3; on
+  if you had the plugin before). Only when every hook is manned; an empty hook comes first.
 - **Crew stopped: level too low.** Your Sailing level, boosted or not, dropped below what the wreck needs.
 - **Boost warning.** Before a boost wears off below the wreck's level, after the crew stop, or both (both by
   default). Sent the same way as "Crew stopped: level too low".
@@ -64,8 +63,7 @@ Reminders, the repeat is called "Repeat every" and the highlight "Show where to 
   right there. The game shows nothing for this; nudging the boat or assigning them again usually starts them.
 
 **Settings:** Crew and hooks → Better crewmate free, Flash the swap on screen, Crew stopped: level too low, Boost
-warning, Crew stopped at a wreck. **(2.3)** Under Reminders in 2.2, the last one called "Crew stopped, wreck in
-reach".
+warning, Crew stopped at a wreck.
 
 ## Wrecks
 
@@ -89,7 +87,7 @@ reach".
 
 ## Keeping the chat and the screen tidy
 
-**Hide crew text** (Salvage spots) **(2.3)**: hides the text over every crewmate's head, yours and other
+**Hide crew text** (Salvage spots): hides the text over every crewmate's head, yours and other
 boats' ("Managed to hook some salvage! I'll put it in the cargo hold.", "Wooo wooo."), players' orders to their crew
 over their heads ("Jenkins, take a rest!", "..., take control of the helm!"), and your own orders in the chat box,
 so a busy spot stays readable; the hold count still reads every line. Everything else players say stays. Choose

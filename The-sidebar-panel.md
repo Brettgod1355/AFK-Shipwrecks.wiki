@@ -57,7 +57,7 @@ it, plus **Add suggested drops**. See [Sorting and your next step](Sorting-and-y
 
 At the top, **Full guide on the wiki** opens this wiki in your browser.
 
-Then **Find a setting**: type a word and it lists the matching settings and which section each is in. **(2.3)** It
+Then **Find a setting**: type a word and it lists the matching settings and which section each is in. It
 forgives wording: "highlighting" finds "highlight", "turn off the highlights" finds the same as "highlight", and
 highlight, outline and box find each other.
 Then short explanations of the boxes, the buttons and the rest.

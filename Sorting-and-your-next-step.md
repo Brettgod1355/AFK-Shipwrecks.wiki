@@ -63,7 +63,7 @@ On your own boat, the plugin outlines where to go next:
    plus what your crew have brought in since, and remembers it for each boat when you log out; on a boat
    whose hold it has never seen open, both light until you open it. With no
    wreck in reach, the hold lights if there's salvage in it.
-5. Open the hold and close it without taking anything, and only the hook stays lit. **(2.3)** Unless the hold
+5. Open the hold and close it without taking anything, and only the hook stays lit, unless the hold
    could fill your free inventory: then a look inside (to check the count) keeps the hold lit. Once you're
    hooking at a wreck, nothing is lit until your inventory needs emptying.
 6. While the hold is open, only the station shows, as soon as you take salvage out, so you can click it to
@@ -83,6 +83,4 @@ Shift-right-click to mark; Box kept items; Box salvage in the hold; the four col
 
 Next step highlights: Salvage highlight; Hook highlight; Empty hook crew highlight. Set
 the first two to Off and switch the third off to turn every highlight off. See
-[Settings](Settings#next-step-highlights). **(2.3)** In 2.2 the first two are under Inventory sorting and the third
-under Reminders, and the names are "Keep if GE beats alch by", "Highlight where salvage goes", "Point to a hook"
-and "Show where to click for an empty hook".
+[Settings](Settings#next-step-highlights).

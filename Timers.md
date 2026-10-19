@@ -39,8 +39,7 @@ real time is never later than shown and often sooner.
 
 The overlay's wrecks line shows how many wrecks are in reach and how long the longest has left.
 
-**Settings:** Wrecks → Timers on wrecks, Show what the plugin sees; Overlay → Show wrecks line. **(2.3)** In 2.2
-the first two are under Wreck tracking.
+**Settings:** Wrecks → Timers on wrecks, Show what the plugin sees; Overlay → Show wrecks line.
 
 ## The next wreck at your spot
 
@@ -58,7 +57,7 @@ much of the time a wreck has been up and folds that into the countdown.
 
 If you've been waiting a while on an ordinary world it mentions the salvaging worlds once in chat. With
 **Salvaging world alert** on, a flashing notice also sits in the middle of the screen until a wreck is up or you
-hop (on by default before 2.3; off for new installs from **(2.3)**).
+hop (off for new installs since 2.3).
 
 **Settings:** Salvaging worlds → Salvaging worlds, Salvaging world tip, Salvaging world alert.
 

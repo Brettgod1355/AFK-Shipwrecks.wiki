@@ -20,7 +20,7 @@ the whole boat.
 ## Once you're parked
 
 - The yellow boxes go, to clear the view. They come back the moment you drift out.
-- 10 seconds after the boat stops (**(2.3)**; 20 before, and still 20 if you had the plugin already), the green
+- 10 seconds after the boat stops (20 before 2.3, and still 20 if you had the plugin already), the green
   boxes go too (at login as well), and come back the moment the boat moves.
 - The words "Parked in double spot" stay in the middle of your boat while every hook is in it.
 
@@ -62,5 +62,4 @@ please [tell me](https://github.com/Brettgod1355/AFK-Shipwrecks/issues) and I'll
 
 Wrecks: Mark wrecks; Wreck reach color; Hide reach boxes once parked; Double spot boxes; Double spot color;
 Parked color; Label double spots; Hide doubles after; Say "Parked" after hiding; Fill the boxes. See
-[Settings](Settings#wrecks). **(2.3)** The section is called "Wrecks and parking" in 2.2, and Hide doubles after is "Hide double spot
-boxes after".
+[Settings](Settings#wrecks).
