@@ -29,8 +29,9 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   shorter: "Salvage highlight", "Hook highlight", "Empty hook crew highlight", "Crew stopped at a wreck",
   "Hide doubles after", "GE beats alch by"). Hover text wraps instead of running off the screen. Nothing you've
   set changes.
-- **Quieter overlay for new installs:** the clock time and hooks line start off and the text starts at 100%
-  (was 150%). If you already have the plugin, your settings stay as they are.
+- **Quieter for new installs:** the clock time and hooks line start off, the text starts at 100% (was 150%), and
+  the flashing SWAP CREW and salvaging world notices start off (their notification and chat tip stay). If you
+  already have the plugin, your settings stay as they are.
 - **A look in the hold keeps it lit:** opening the cargo hold just to check the count no longer switches the
   highlight to a hook while the hold could fill your inventory.
 - **Find a setting understands more ways of asking:** "highlighting", "boxes" or "turn off the highlights" now find

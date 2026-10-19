@@ -79,8 +79,8 @@ The big banner at the top of the game.
   the crew stop (**After crew stop**), or **Both**. Sent the way "Crew stopped: level too low" is set. **(2.3)**
   The choices are shorter names for the same three.
 - **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
-- **Flash the swap on screen** *(on)*: a SWAP CREW notice mid-screen until you swap. Turn off to get only the
-  notification.
+- **Flash the swap on screen** *(off; on before 2.3)* **(2.3)**: a SWAP CREW notice mid-screen until you swap.
+  Off gives only the notification. If you had the plugin before 2.3, your setting stays as it was.
 - **Hide crew text** *(Salvage spots)* **(2.3)**: the text over every crewmate's head, yours and other boats'
   (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
   the chat box. At **Salvage spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
@@ -137,9 +137,9 @@ See [Timers](Timers#salvaging-worlds).
 - **Salvaging worlds** *(596, 597)*: worlds to treat as salvaging worlds. Worlds the world list labels as
   salvaging are always included. Add any you find busy.
 - **Salvaging world tip** *(on)*: one line in chat after a long wait on an ordinary world.
-- **Salvaging world alert** *(on)*: a flashing notice mid-screen, after a quarter of a minute with no wreck up
-  off those worlds, naming the worlds to hop to. It goes when a wreck is up or you hop. Turn it off if you
-  prefer an ordinary world.
+- **Salvaging world alert** *(off; on before 2.3)* **(2.3)**: a flashing notice mid-screen, after a quarter of a
+  minute with no wreck up off those worlds, naming the worlds to hop to. It goes when a wreck is up or you hop.
+  Turn it on if you want more than the tip. If you had the plugin before 2.3, your setting stays as it was.
 
 ## Sidebar
 

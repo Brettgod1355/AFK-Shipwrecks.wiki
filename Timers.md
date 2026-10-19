@@ -56,8 +56,9 @@ On the official salvaging worlds (596 and 597, plus any you add) every wreck sit
 wreck near you is replaced quickly. Elsewhere your crew can sit idle a long time. The plugin measures how
 much of the time a wreck has been up and folds that into the countdown.
 
-If you've been waiting a while on an ordinary world it mentions the salvaging worlds once in chat, and a
-flashing notice sits in the middle of the screen until a wreck is up or you hop.
+If you've been waiting a while on an ordinary world it mentions the salvaging worlds once in chat. With
+**Salvaging world alert** on, a flashing notice also sits in the middle of the screen until a wreck is up or you
+hop (on by default before 2.3; off for new installs from **(2.3)**).
 
 **Settings:** Salvaging worlds → Salvaging worlds, Salvaging world tip, Salvaging world alert.
 

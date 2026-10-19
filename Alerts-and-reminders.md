@@ -53,8 +53,9 @@ Reminders, the repeat is called "Repeat every" and the highlight "Show where to 
 ## Crew reminders
 
 - **Better crewmate free.** A crewmate with more deckhandiness is idle while a weaker one works a hook. Once
-  the pair has stood ten seconds it says who to swap, and a flashing "SWAP CREW" notice (and a Swap line on
-  the overlay) stays until you do. Only when every hook is manned; an empty hook comes first.
+  the pair has stood ten seconds it says who to swap, and a Swap line on the overlay stays until you do. With
+  **Flash the swap on screen** on, a flashing "SWAP CREW" notice stays too (on by default before 2.3; off for new
+  installs from **(2.3)**). Only when every hook is manned; an empty hook comes first.
 - **Crew stopped: level too low.** Your Sailing level, boosted or not, dropped below what the wreck needs.
 - **Boost warning.** Before a boost wears off below the wreck's level, after the crew stop, or both (both by
   default). Sent the same way as "Crew stopped: level too low".
