@@ -38,6 +38,11 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   the right settings.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).
 
+**2.4**, after 2.3:
+
+- **No false empty-hook alarm when your wreck sinks:** standing at your own hook when its wreck sinks no longer
+  says to assign a crewmate. Nothing is said until a wreck rises; then "Your hook is idle" says to click it.
+
 ## Thinking about
 
 - Loot stats: what each wreck type gave you, and who hooked it.
