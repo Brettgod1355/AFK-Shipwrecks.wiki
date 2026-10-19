@@ -31,6 +31,8 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   set changes.
 - **Quieter overlay for new installs:** the clock time and hooks line start off and the text starts at 100%
   (was 150%). If you already have the plugin, your settings stay as they are.
+- **A look in the hold keeps it lit:** opening the cargo hold just to check the count no longer switches the
+  highlight to a hook while the hold could fill your inventory.
 - **Find a setting understands more ways of asking:** "highlighting", "boxes" or "turn off the highlights" now find
   the right settings.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).
