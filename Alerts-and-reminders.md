@@ -37,7 +37,7 @@ Both alerts can play a sound as well, your own if you like: the cog on the full 
   itself still waits the grace, in case you forget.
 - **Your hook is idle.** A wreck is up, a hook is empty and only you can take it (no crewmate aboard has
   enough deckhandiness), for example after the wreck you were on sank. Unlike your crew, you don't start
-  again by yourself. **(2.4)** Standing at your own hook after its wreck sank always gets this one, never "assign a
+  again by yourself. **(2.3.1)** Standing at your own hook after its wreck sank always gets this one, never "assign a
   crewmate", even with a spare crewmate aboard; before a wreck rises, nothing is said.
 
 These only fire at a salvaging spot, with a wreck site, up or sunk, within reach of your hooks. An empty hook
