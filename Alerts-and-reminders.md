@@ -42,9 +42,9 @@ Both alerts can play a sound as well, your own if you like: the cog on the full 
 These only fire at a salvaging spot, with a wreck site, up or sunk, within reach of your hooks. An empty hook
 on the way there, or at a dock beside the spots, is your business.
 
-**Settings:** Crew and hooks → Hook empty, crewmate free; Your hook is idle; Grace period; Repeat hook reminder
-every. Next step highlights → Show where to click for an empty hook. **(2.3)** In 2.2 all of these are under
-Reminders, and the repeat is called "Repeat every".
+**Settings:** Crew and hooks → Hook empty, crewmate free; Your hook is idle; Grace period; Remind again
+every. Next step highlights → Empty hook crew highlight. **(2.3)** In 2.2 all of these are under
+Reminders, the repeat is called "Repeat every" and the highlight "Show where to click for an empty hook".
 
 ![The HOOK EMPTY banner and a screen flash, then green boxes leading to Cabin Boy Jenkins until he's back on the hook](https://raw.githubusercontent.com/wiki/Brettgod1355/AFK-Shipwrecks/images/hook-empty.webp)
 
@@ -58,11 +58,12 @@ Reminders, and the repeat is called "Repeat every".
 - **Crew stopped: level too low.** Your Sailing level, boosted or not, dropped below what the wreck needs.
 - **Boost warning.** Before a boost wears off below the wreck's level, after the crew stop, or both (both by
   default). Sent the same way as "Crew stopped: level too low".
-- **Crew stopped, wreck in reach.** The crew stopped bringing salvage in although a wreck they can work is
+- **Crew stopped at a wreck.** The crew stopped bringing salvage in although a wreck they can work is
   right there. The game shows nothing for this; nudging the boat or assigning them again usually starts them.
 
 **Settings:** Crew and hooks → Better crewmate free, Flash the swap on screen, Crew stopped: level too low, Boost
-warning, Crew stopped, wreck in reach. **(2.3)** Under Reminders in 2.2.
+warning, Crew stopped at a wreck. **(2.3)** Under Reminders in 2.2, the last one called "Crew stopped, wreck in
+reach".
 
 ## Wrecks
 
@@ -86,11 +87,11 @@ warning, Crew stopped, wreck in reach. **(2.3)** Under Reminders in 2.2.
 
 ## Keeping the chat and the screen tidy
 
-**Hide crew text** (at salvaging spots) **(2.3)**: hides the text over every crewmate's head, yours and other
+**Hide crew text** (Salvage spots) **(2.3)**: hides the text over every crewmate's head, yours and other
 boats' ("Managed to hook some salvage! I'll put it in the cargo hold.", "Wooo wooo."), players' orders to their crew
 over their heads ("Jenkins, take a rest!", "..., take control of the helm!"), and your own orders in the chat box,
 so a busy spot stays readable; the hold count still reads every line. Everything else players say stays. Choose
-**At salvaging spots** (crews talk as normal anywhere else), **Everywhere**, or **Off**. Before 2.3 this was the
+**Salvage spots** (crews talk as normal anywhere else), **Everywhere**, or **Off**. Before 2.3 this was the
 switch "Hide crew orders in chat", which kept your own orders out of the chat box at a spot; if you had it off, it
 stays off.
 

@@ -22,16 +22,19 @@ The panel at the top of the game. See [The overlay](The-overlay).
   your boat. Alerts and banners show either way.
 - **Show timer** *(on)*: the countdown to a full hold. Turn it off if you only want the counter and status;
   lines like "Waiting for a wreck" stay.
-- **Show clock time** *(on)*: also show the time of day the hold will be full.
+- **Show clock time** *(off; on before 2.3)* **(2.3)**: also show the time of day the hold will be full. If you
+  had the plugin before 2.3, your setting stays as it was.
 - **Clock format** *(12-hour)*: 6:25 PM or 18:25.
 - **Show cargo counter** *(on)*: used and total cargo slots.
 - **Counter shows** *(used of total)*: 154/160, 6 left, or 96%. Slots left is handy when you deposit by
   hand and want to know how much room is left.
 - **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the counter's format, colored
   green to red as it fills. Turn it off if you'd rather keep the deck clean.
-- **Show hooks line** *(on)*: who's on each hook.
+- **Show hooks line** *(off; on before 2.3)* **(2.3)**: who's on each hook. If you had the plugin before 2.3,
+  your setting stays as it was.
 - **Show wrecks line** *(on)*: how many wrecks are in reach and how long the longest has left.
-- **Text size** *(150%)*: 100% is RuneLite's normal overlay size. Lower it on a small screen.
+- **Text size** *(100%; 150% before 2.3)* **(2.3)**: 100% is RuneLite's normal overlay size. Raise it on a
+  big screen. If you had the plugin before 2.3, your setting stays as it was.
 - **Countdown infobox** *(off)*: the time to a full hold as a small RuneLite infobox, hover for detail. Turn
   it on if you hide the overlay or play with lots of other overlays.
 
@@ -39,7 +42,7 @@ The panel at the top of the game. See [The overlay](The-overlay).
 
 - **Full-hold notification** *(on)* **(2.3)**: sent when the hold is completely full. Use the cog to choose
   sound, tray popup, screen flash and focus. Called "Notification" before 2.3.
-- **Repeat full-hold alert every** *(0, alert once)* **(2.3)**: send the alert again this often while the hold
+- **Repeat alert every** *(0, alert once)* **(2.3)**: send the alert again this often while the hold
   stays full. Repeats wait while your boat is moving, so sailing to the bank is quiet. Set it if you tend to miss
   the first one. Called "Repeat every" before 2.3.
 - **Warn with slots left** *(5)*: an early warning this many slots before full. 0 turns it off. Raise it if
@@ -67,24 +70,26 @@ The big banner at the top of the game.
 - **Your hook is idle** *(on)*: a wreck is up and only you can take the empty hook.
 - **Grace period** *(10 seconds)*: how long a hook may stand empty before the first reminder, sorting or not.
   Raise it if you take your time sorting; using the hold buys a little extra anyway.
-- **Repeat hook reminder every** *(60 seconds)* **(2.3)**: how often the empty-hook reminder repeats. 0 reminds
+- **Remind again every** *(60 seconds)* **(2.3)**: how often the empty-hook reminder repeats. 0 reminds
   once. Called "Repeat every" before 2.3.
-- **Crew stopped, wreck in reach** *(on)*: the crew stopped although a wreck is right there.
+- **Crew stopped at a wreck** *(on)* **(2.3)**: the crew stopped although a wreck is right there. Called "Crew
+  stopped, wreck in reach" before 2.3.
 - **Crew stopped: level too low** *(on)*: your Sailing level, boosted or not, dropped below the wreck's.
-- **Boost warning** *(before and after)*: warn just before a boost drops below the wreck's level, after the
-  crew stop, or both. Sent the way "Crew stopped: level too low" is set.
+- **Boost warning** *(Both)*: warn just before a boost drops below the wreck's level (**Before it ends**), after
+  the crew stop (**After crew stop**), or **Both**. Sent the way "Crew stopped: level too low" is set. **(2.3)**
+  The choices are shorter names for the same three.
 - **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
 - **Flash the swap on screen** *(on)*: a SWAP CREW notice mid-screen until you swap. Turn off to get only the
   notification.
-- **Hide crew text** *(At salvaging spots)* **(2.3)**: the text over every crewmate's head, yours and other boats'
+- **Hide crew text** *(Salvage spots)* **(2.3)**: the text over every crewmate's head, yours and other boats'
   (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
-  the chat box. **At salvaging spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
+  the chat box. At **Salvage spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
   it was the switch "Hide crew orders in chat" (your own orders in the chat box at a spot); off stays off.
 
 ## Reminders
 
 See [Alerts and reminders](Alerts-and-reminders) and [Timers](Timers#idle-logout). Before 2.3 this section also held
-everything now under Crew and hooks, and Show where to click for an empty hook.
+everything now under Crew and hooks, and Empty hook crew highlight.
 
 - **Idle logout coming** *(on)*: before the game logs you out for idling, while you're on your own boat.
 - **Warn before logout** *(60 seconds)*: how long before. 0 never warns.
@@ -115,9 +120,9 @@ everything now under Crew and hooks, and Show where to click for an empty hook.
 - **Double spot color** *(green)*: while you're not parked in them.
 - **Parked color** *(faint cyan)*: once every hook is inside.
 - **Label double spots** *(on)*: "Double spot", the hook count, and "Parked".
-- **Hide double spot boxes after** *(10 seconds; 20 before 2.3)* **(2.3)**: how long after the boat stops they go;
+- **Hide doubles after** *(10 seconds; 20 before 2.3)* **(2.3)**: how long after the boat stops they go;
   they come back when it moves. 0 keeps them on screen. If you had the plugin before 2.3, your setting stays as it
-  was.
+  was. Called "Hide double spot boxes after" before 2.3.
 - **Say "Parked" after hiding** *(on)*: keep "Parked in double spot" on your boat once the boxes have gone.
 - **Fill the boxes** *(on)*: shade the inside of the boxes. Off draws outlines only, so nothing on the water
   is tinted.
@@ -152,11 +157,12 @@ See [The sidebar panel](The-sidebar-panel).
 See [Sorting and your next step](Sorting-and-your-next-step).
 
 - **Box inventory items** *(on)*: the colored boxes on your inventory.
-- **Show boxes** *(on my boat at a salvaging spot)*: or whenever you're on your boat, or everywhere.
+- **Show boxes** *(Salvage spots)*: on your boat at a salvaging spot, **On my boat** whenever you're on your
+  boat, or **Everywhere**.
 - **Alch from** *(1,000 gp)*: an unmarked item that alchs for at least this gets the alch box. Raise it to
   alch less, lower it to alch more.
-- **Keep if GE beats alch by** *(0, off)*: an item that would be alched gets the keep box instead when its
-  Grand Exchange price beats its alch value by at least this much.
+- **GE beats alch by** *(0, off)* **(2.3)**: an item that would be alched gets the keep box instead when its
+  Grand Exchange price beats its alch value by at least this much. Called "Keep if GE beats alch by" before 2.3.
 - **Shift-right-click to mark** *(on)*: the AFK Shipwrecks entry in an item's menu, while Shift is held, on
   your own boat.
 - **Box kept items** *(off)*: draw the keep box at all. Off leaves kept items plain so the rest stand out.
@@ -169,15 +175,15 @@ See [Sorting and your next step](Sorting-and-your-next-step).
 under Inventory sorting and the third under Reminders. See [Sorting and your next step](Sorting-and-your-next-step).
 To turn every highlight off, set the first two to Off and switch the third off.
 
-- **Highlight where salvage goes** *(Automatic)*: your next step on deck. Automatic follows the whole loop;
-  Salvaging station or Cargo hold lights only that one (pick Cargo hold if you never use the station); Off
-  turns it off.
-- **Point to a hook** *(free, or the weakest crewmate's)*: with nothing left to sort or deposit and a wreck
+- **Salvage highlight** *(Automatic)*: your next step on deck. Automatic follows the whole loop;
+  Station or Cargo hold lights only that one (pick Cargo hold if you never use the station); Off turns it off.
+  Called "Highlight where salvage goes" before 2.3, with "Salvaging station" for Station.
+- **Hook highlight** *(Free or weakest)*: with nothing left to sort or deposit and a wreck
   in reach, light a hook, unless the hold holds enough salvage to fill your free inventory (then the hold lights
-  instead). Free hooks only never points at a crewed hook; Off turns it off.
-- **Show where to click for an empty hook** *(on)*: flashing green boxes on each click to fill an empty hook,
+  instead). Free only never points at a crewed hook; Off turns it off. Called "Point to a hook" before 2.3.
+- **Empty hook crew highlight** *(on)*: flashing green boxes on each click to fill an empty hook,
   from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
-  the way by heart.
+  the way by heart. Called "Show where to click for an empty hook" before 2.3.
 
 ## Say when updated
 

@@ -24,8 +24,13 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   have the plugin, your setting stays as it is.
 - **Tidier settings:** the hook and crew reminders get their own **Crew and hooks** section, the wreck timers join
   **Wrecks** (was Wrecks and parking), and the station, hold and hook outlines get a **Next step highlights**
-  section, so they're easy to find and turn off. Look-alike names are clearer ("Repeat full-hold alert every",
-  "Repeat hook reminder every", "Full-hold notification"). Nothing you've set changes.
+  section, so they're easy to find and turn off. Look-alike names are clearer ("Repeat alert every",
+  "Remind again every", "Full-hold notification"), and every name fits beside its box (the long ones are
+  shorter: "Salvage highlight", "Hook highlight", "Empty hook crew highlight", "Crew stopped at a wreck",
+  "Hide doubles after", "GE beats alch by"). Hover text wraps instead of running off the screen. Nothing you've
+  set changes.
+- **Quieter overlay for new installs:** the clock time and hooks line start off and the text starts at 100%
+  (was 150%). If you already have the plugin, your settings stay as they are.
 - **Find a setting understands more ways of asking:** "highlighting", "boxes" or "turn off the highlights" now find
   the right settings.
 - **New videos on the plugin's page**, already in the [Gallery](Gallery).

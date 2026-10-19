@@ -46,5 +46,5 @@ back when it closes.
 ## Settings
 
 Overlay: Show overlay; Show timer; Show clock time; Clock format; Show cargo counter; Counter shows; Count on
-the hold; Show hooks line; Show wrecks line; Text size (150% by default); Countdown infobox. See
+the hold; Show hooks line; Show wrecks line; Text size (100% by default; 150% before 2.3); Countdown infobox. See
 [Settings](Settings#overlay).
