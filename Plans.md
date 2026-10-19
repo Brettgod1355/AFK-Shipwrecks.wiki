@@ -27,5 +27,3 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
   means cutting the boats' shapes out of the boxes every frame. The game only gives rough outlines, so it looked
   blocky and cost frames; tried for 2.3 and dropped.
 - **Shared "which worlds have wrecks up" data.** It would need a server and information about other players.
-- **Its own world map markers.** RuneLite's World Map plugin already shows every salvaging spot and its
-  level.
