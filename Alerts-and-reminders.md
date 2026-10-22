@@ -53,16 +53,20 @@ every. Next step highlights → Empty hook crew highlight.
 ## Crew reminders
 
 - **Better crewmate free.** A crewmate with more deckhandiness is idle while a weaker one works a hook. Once
-  the pair has stood ten seconds it says who to swap, and a Swap line on the overlay stays until you do. With
-  **Flash the swap on screen** on, a flashing "SWAP CREW" notice stays too (off for new installs since 2.3; on
-  if you had the plugin before). Only when every hook is manned; an empty hook comes first.
+  the pair has stood ten seconds it says who to swap, and a Swap line on the overlay stays until you do. A "SWAP
+  CREW" notice stays in the middle of the screen too, as **Swap on screen** is set. Only when every hook is
+  manned; an empty hook comes first. **(2.3.1)** If you took the stronger crewmate's hook yourself, it says so:
+  "You took Cabin Boy Jenkins's hook (deckhandiness 4) while Ex-Captain Siad (3) works the other: put Jenkins on
+  in Siad's place, and next time take Siad's hook instead." And it is said again each time it happens (once the
+  swap has been gone for 15 seconds), not once per session. In 2.3 the notice is "Flash the swap on screen", a
+  flashing one.
 - **Crew stopped: level too low.** Your Sailing level, boosted or not, dropped below what the wreck needs.
 - **Boost warning.** Before a boost wears off below the wreck's level, after the crew stop, or both (both by
   default). Sent the same way as "Crew stopped: level too low".
 - **Crew stopped at a wreck.** The crew stopped bringing salvage in although a wreck they can work is
   right there. The game shows nothing for this; nudging the boat or assigning them again usually starts them.
 
-**Settings:** Crew and hooks → Better crewmate free, Flash the swap on screen, Crew stopped: level too low, Boost
+**Settings:** Crew and hooks → Better crewmate free, Swap on screen, Crew stopped: level too low, Boost
 warning, Crew stopped at a wreck.
 
 ## Wrecks

@@ -79,8 +79,9 @@ Split from Reminders in 2.3. See [Alerts and reminders](Alerts-and-reminders) fo
   the crew stop (**After crew stop**), or **Both**. Sent the way "Crew stopped: level too low" is set.
   Before 2.3 the choices had longer names.
 - **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
-- **Flash the swap on screen** *(off; on before 2.3)*: a SWAP CREW notice mid-screen until you swap.
-  Off gives only the notification. If you had the plugin before 2.3, your setting stays as it was.
+- **Swap on screen** *(On)* **(2.3.1)**: a SWAP CREW notice mid-screen until you swap. **On** shows it steady,
+  **Flash** makes it flash, **Off** leaves only the notification and the overlay line. It was the switch "Flash the
+  swap on screen" in 2.3: on becomes On (steady), off stays Off.
 - **Hide crew text** *(Salvage spots)*: the text over every crewmate's head, yours and other boats'
   (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
   the chat box. At **Salvage spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3
