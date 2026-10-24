@@ -32,7 +32,7 @@ Want to see it first? The **[Gallery](Gallery)** has every video and animation i
 
 ## News
 
-- **[Changelog](Changelog)**: what each version brought, on the [Releases](https://github.com/Brettgod1355/AFK-Shipwrecks/releases) page.
+- **[Changelog](https://github.com/Brettgod1355/AFK-Shipwrecks/releases)**: what each version brought, on the Releases page.
 - **[Plans](Plans)**: what I'm working on, what I'm thinking about, and what I've decided against.
 
 ## Found a bug or have an idea?
