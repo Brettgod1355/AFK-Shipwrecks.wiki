@@ -18,5 +18,5 @@
 - [Using it with other plugins](Using-it-with-other-plugins)
 
 **News**
-- [Changelog](Changelog)
+- [Changelog](https://github.com/Brettgod1355/AFK-Shipwrecks/releases)
 - [Plans](Plans)
