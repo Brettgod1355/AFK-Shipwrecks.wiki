@@ -38,7 +38,7 @@ The panel at the top of the game. See [The overlay](The-overlay).
 
 ## Cargo hold
 
-**(2.3.2)** The count written on the cargo hold. In 2.3.1, Count on the hold is under Overlay and the rest isn't there
+**(2.4)** The count written on the cargo hold. In 2.3.1, Count on the hold is under Overlay and the rest isn't there
 yet. Your Count on the hold choice carries over.
 
 - **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the middle of the hold, whenever you're on
@@ -201,9 +201,9 @@ To turn every highlight off, set the first two to Off and switch the third off.
 
 ## Chat messages
 
-**(2.3.2)** The plugin's own lines in the chat box. In 2.3.1, Say when updated sits on its own at the very bottom.
+**(2.4)** The plugin's own lines in the chat box. In 2.3.1, Say when updated sits on its own at the very bottom.
 
 - **Say when updated** *(on)*: one line in chat the first time you log in after an update, saying what's new.
-- **Plugin conflicts** *(on)* **(2.3.2)**: once each login, the first time you're on your boat at a salvaging spot,
+- **Plugin conflicts** *(on)* **(2.4)**: once each login, the first time you're on your boat at a salvaging spot,
   when the Sailing plugin shows the same things (its cargo hold count or its wreck outlines), one line says which of
   its settings to turn off to see only AFK Shipwrecks'. See [Using it with other plugins](Using-it-with-other-plugins).

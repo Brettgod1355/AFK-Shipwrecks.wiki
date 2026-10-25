@@ -6,7 +6,7 @@ lights up your next step on deck. It never clicks anything for you.
 
 Install it from the RuneLite Plugin Hub: search for **AFK Shipwrecks**.
 
-> Parts marked **(2.3.2)** come with the next update. Until then the plugin works as in 2.3.1.
+> Parts marked **(2.4)** come with the next update. Until then the plugin works as in 2.3.1.
 
 ## New here?
 

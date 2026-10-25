@@ -11,7 +11,7 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Working on
 
-**2.3.2**, being tested now:
+**2.4**, being tested now:
 
 - **The count on the hold sits in the middle of the hold,** not floating above it, with its own **Cargo hold** settings:
   what it reads, its size, and its colors (neon green to yellow to red as it fills, steps at your warning, or one color).
