@@ -28,8 +28,6 @@ The panel at the top of the game. See [The overlay](The-overlay).
 - **Show cargo counter** *(on)*: used and total cargo slots.
 - **Counter shows** *(used of total)*: 154/160, 6 left, or 96%. Slots left is handy when you deposit by
   hand and want to know how much room is left.
-- **Count on the hold** *(on)*: writes the count on the cargo hold itself (in the middle of the hold **(2.3.2)**), in the counter's format, colored
-  green to red as it fills. Turn it off if you'd rather keep the deck clean.
 - **Show hooks line** *(off; on before 2.3)*: who's on each hook. If you had the plugin before 2.3,
   your setting stays as it was.
 - **Show wrecks line** *(on)*: how many wrecks are in reach and how long the longest has left.
@@ -37,6 +35,21 @@ The panel at the top of the game. See [The overlay](The-overlay).
   big screen. If you had the plugin before 2.3, your setting stays as it was.
 - **Countdown infobox** *(off)*: the time to a full hold as a small RuneLite infobox, hover for detail. Turn
   it on if you hide the overlay or play with lots of other overlays.
+
+## Cargo hold
+
+**(2.3.2)** The count written on the cargo hold. In 2.3.1, Count on the hold is under Overlay and the rest isn't there
+yet. Your Count on the hold choice carries over.
+
+- **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the middle of the hold, whenever you're on
+  your own boat. Turn it off if you'd rather keep the deck clean.
+- **Count shows** *(Same as overlay)*: what it reads: the overlay's Counter shows, or its own: used of total
+  (154/160), slots left (6 left) or percent full (96%).
+- **Count size** *(100%)*: how big it's drawn; 100% is RuneLite's normal overlay text size.
+- **Color style** *(Fade)*: **Fade** goes from the empty color to the full color as the hold fills; **Steps** shows the
+  empty color, then the nearly-full color once Warn with slots left is reached, then the full color; **One color**
+  always shows the empty color.
+- **When empty**, **When nearly full**, **When full** *(green, orange, red)*: the three colors.
 
 ## Full hold
 

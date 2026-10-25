@@ -26,7 +26,7 @@ Sailing plugin's settings overlap (this count and the wreck outlines below) and 
 
 **To show only one count:**
 - Only AFK Shipwrecks': in the Sailing plugin, *Cargo Hold Tracking* → turn off **Item Count**.
-- Only the Sailing plugin's: in AFK Shipwrecks, *Overlay* → turn off **Count on the hold**.
+- Only the Sailing plugin's: in AFK Shipwrecks, *Cargo hold* (*Overlay* in 2.3.1) → turn off **Count on the hold**.
 
 AFK Shipwrecks' timer and alerts use its own count either way.
 
