@@ -20,7 +20,7 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Thinking about
 
-- Loot stats: what each wreck type gave you, and who hooked it.
+- Loot stats.
 - The value of what's in your hold.
 
 ## Decided against
