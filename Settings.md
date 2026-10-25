@@ -43,9 +43,9 @@ yet. Your Count on the hold choice carries over.
 
 - **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the middle of the hold, whenever you're on
   your own boat. Turn it off if you'd rather keep the deck clean.
-- **Count shows** *(Same as overlay)*: what it reads: the overlay's Counter shows, or its own: used of total
-  (154/160), slots left (6 left) or percent full (96%).
-- **Count size** *(100%)*: how big it's drawn; 100% is RuneLite's normal overlay text size.
+- **Count shows** *(Used of total)*: what it reads: used of total (154/160), slots left (6 left) or percent full
+  (96%).
+- **Hold text size** *(100%)*: how big it's drawn; 100% is RuneLite's normal overlay text size.
 - **Color style** *(Fade)*: **Fade** goes from the empty color through the nearly-full color (at half full) to the
   full color as the hold fills; **Steps** jumps from one color to the next at the two percentages below, with no fade in
   between; **One color** always shows the empty color.
