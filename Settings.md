@@ -52,6 +52,7 @@ yet. Your Count on the hold choice carries over.
 - **Steps: nearly full at** *(75%)*, **Steps: full at** *(100%)*: with Steps, how full the hold is when the count turns
   the nearly-full color, then the full color. Percentages of your hold's size, so every hold changes at the same point.
 - **When empty**, **When nearly full**, **When full** *(neon green, yellow, red)*: the three colors.
+  **One color** uses the When empty color all the time.
 
 ## Full hold
 
