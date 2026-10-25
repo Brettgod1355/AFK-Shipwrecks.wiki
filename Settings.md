@@ -186,7 +186,11 @@ To turn every highlight off, set the first two to Off and switch the third off.
   from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
   the way by heart. Called "Show where to click for an empty hook" before 2.3.
 
-## Say when updated
+## Chat messages
 
-At the very bottom. *Default: on.* One line in chat the first time you log in after an update, saying what's
-new.
+**(2.3.2)** The plugin's own lines in the chat box. In 2.3.1, Say when updated sits on its own at the very bottom.
+
+- **Say when updated** *(on)*: one line in chat the first time you log in after an update, saying what's new.
+- **Plugin conflicts** *(on)* **(2.3.2)**: once each login, the first time you're on your boat at a salvaging spot,
+  when the Sailing plugin shows the same things (its cargo hold count or its wreck outlines), one line says which of
+  its settings to turn off to see only AFK Shipwrecks'. See [Using it with other plugins](Using-it-with-other-plugins).
