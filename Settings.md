@@ -46,10 +46,10 @@ yet. Your Count on the hold choice carries over.
 - **Count shows** *(Same as overlay)*: what it reads: the overlay's Counter shows, or its own: used of total
   (154/160), slots left (6 left) or percent full (96%).
 - **Count size** *(100%)*: how big it's drawn; 100% is RuneLite's normal overlay text size.
-- **Color style** *(Fade)*: **Fade** goes from the empty color to the full color as the hold fills; **Steps** shows the
+- **Color style** *(Fade)*: **Fade** goes from the empty color through the nearly-full color (at half full) to the full color as the hold fills; **Steps** shows the
   empty color, then the nearly-full color once Warn with slots left is reached, then the full color; **One color**
   always shows the empty color.
-- **When empty**, **When nearly full**, **When full** *(green, orange, red)*: the three colors.
+- **When empty**, **When nearly full**, **When full** *(neon green, yellow, red)*: the three colors.
 
 ## Full hold
 
