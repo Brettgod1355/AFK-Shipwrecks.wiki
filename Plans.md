@@ -14,7 +14,7 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 **2.4**, being tested now:
 
 - **The count on the hold sits in the middle of the hold,** not floating above it, with its own **Cargo hold** settings:
-  what it reads, its size, and its colors (neon green to yellow to red as it fills, steps at your warning, or one color).
+  what it reads, its size, and its colors (neon green to yellow to red as it fills, steps at 75% and full, or one color).
 - **If you also use the Sailing plugin,** once each login at a salvaging spot one chat line says which of its settings
   show the same things as AFK Shipwrecks (the hold count, the wreck outlines) and where to turn them off. It's the new
   **Plugin conflicts** setting, in a new **Chat messages** section with Say when updated.
