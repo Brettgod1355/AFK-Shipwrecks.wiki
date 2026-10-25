@@ -20,6 +20,9 @@ line. The count and the hold's size are remembered per boat across logins, and o
 I've spent a lot of time testing this against the real hold; see [How it works and its
 limits](How-it-works-and-its-limits#1-the-hold-count).
 
+**(2.3.2)** The first time you're on your boat with both plugins on, AFK Shipwrecks says once in chat which of the
+Sailing plugin's settings overlap (this count and the wreck outlines below) and where to turn them off.
+
 **To show only one count:**
 - Only AFK Shipwrecks': in the Sailing plugin, *Cargo Hold Tracking* → turn off **Item Count**.
 - Only the Sailing plugin's: in AFK Shipwrecks, *Overlay* → turn off **Count on the hold**.

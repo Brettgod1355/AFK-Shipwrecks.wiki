@@ -14,6 +14,8 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 **2.3.2**, being tested now:
 
 - **The count on the hold sits in the middle of the hold,** not floating above it.
+- **If you also use the Sailing plugin,** one chat line the first time you're on your boat says which of its settings
+  show the same things as AFK Shipwrecks (the hold count, the wreck outlines) and where to turn them off.
 
 ## Thinking about
 
