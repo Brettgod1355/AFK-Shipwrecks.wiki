@@ -11,14 +11,9 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Working on
 
-**2.3.1**, being tested now (2.4 if features join it):
+**2.3.2**, being tested now:
 
-- **No false empty-hook alarm when your wreck sinks:** standing at your own hook when its wreck sinks no longer
-  says to assign a crewmate. Nothing is said until a wreck rises; then "Your hook is idle" says to click it.
-- **The swap reminder says when you caused it:** take the stronger crewmate's hook while a weaker one works the
-  other and it says so, and to take the weaker one's hook next time. It comes back each time it happens instead
-  of once per session.
-- **The SWAP CREW notice stays steady** instead of flashing; "Swap on screen" chooses On, Flash or Off.
+- **The count on the hold sits in the middle of the hold,** not floating above it.
 
 ## Thinking about
 

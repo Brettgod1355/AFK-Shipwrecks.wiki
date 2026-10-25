@@ -28,7 +28,7 @@ The panel at the top of the game. See [The overlay](The-overlay).
 - **Show cargo counter** *(on)*: used and total cargo slots.
 - **Counter shows** *(used of total)*: 154/160, 6 left, or 96%. Slots left is handy when you deposit by
   hand and want to know how much room is left.
-- **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the counter's format, colored
+- **Count on the hold** *(on)*: writes the count on the cargo hold itself (in the middle of the hold **(2.3.2)**), in the counter's format, colored
   green to red as it fills. Turn it off if you'd rather keep the deck clean.
 - **Show hooks line** *(off; on before 2.3)*: who's on each hook. If you had the plugin before 2.3,
   your setting stays as it was.
@@ -79,9 +79,9 @@ Split from Reminders in 2.3. See [Alerts and reminders](Alerts-and-reminders) fo
   the crew stop (**After crew stop**), or **Both**. Sent the way "Crew stopped: level too low" is set.
   Before 2.3 the choices had longer names.
 - **Better crewmate free** *(on)*: a stronger crewmate is idle while a weaker one works a hook.
-- **Swap on screen** *(On)* **(2.3.1)**: a SWAP CREW notice mid-screen until you swap. **On** shows it steady,
+- **Swap on screen** *(On)*: a SWAP CREW notice mid-screen until you swap. **On** shows it steady,
   **Flash** makes it flash, **Off** leaves only the notification and the overlay line. It was the switch "Flash the
-  swap on screen" in 2.3: on becomes On (steady), off stays Off.
+  swap on screen" before 2.3.1: on became On (steady), off stayed Off.
 - **Hide crew text** *(Salvage spots)*: the text over every crewmate's head, yours and other boats'
   (hidden once the hold count has read it), players' orders to their crew over their heads, and your own orders in
   the chat box. At **Salvage spots** only, **Everywhere** you sail, or **Off** to see what the crews say. Before 2.3

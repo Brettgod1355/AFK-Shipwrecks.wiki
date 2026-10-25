@@ -37,7 +37,7 @@ Both alerts can play a sound as well, your own if you like: the cog on the full 
   itself still waits the grace, in case you forget.
 - **Your hook is idle.** A wreck is up, a hook is empty and only you can take it (no crewmate aboard has
   enough deckhandiness), for example after the wreck you were on sank. Unlike your crew, you don't start
-  again by yourself. **(2.3.1)** Standing at your own hook after its wreck sank always gets this one, never "assign a
+  again by yourself. Standing at your own hook after its wreck sank always gets this one, never "assign a
   crewmate", even with a spare crewmate aboard; before a wreck rises, nothing is said.
 
 These only fire at a salvaging spot, with a wreck site, up or sunk, within reach of your hooks. An empty hook
@@ -55,11 +55,11 @@ every. Next step highlights → Empty hook crew highlight.
 - **Better crewmate free.** A crewmate with more deckhandiness is idle while a weaker one works a hook. Once
   the pair has stood ten seconds it says who to swap, and a Swap line on the overlay stays until you do. A "SWAP
   CREW" notice stays in the middle of the screen too, as **Swap on screen** is set. Only when every hook is
-  manned; an empty hook comes first. **(2.3.1)** If you took the stronger crewmate's hook yourself, it says so:
+  manned; an empty hook comes first. If you took the stronger crewmate's hook yourself, it says so:
   "You took Cabin Boy Jenkins's hook (deckhandiness 4) while Ex-Captain Siad (3) works the other: put Jenkins on
   in Siad's place, and next time take Siad's hook instead." And it is said again each time it happens (once the
-  swap has been gone for 15 seconds), not once per session. In 2.3 the notice is "Flash the swap on screen", a
-  flashing one.
+  swap has been gone for 15 seconds), not once per session. Before 2.3.1 the notice was "Flash the swap on
+  screen", a flashing one.
 - **Crew stopped: level too low.** Your Sailing level, boosted or not, dropped below what the wreck needs.
 - **Boost warning.** Before a boost wears off below the wreck's level, after the crew stop, or both (both by
   default). Sent the same way as "Crew stopped: level too low".
