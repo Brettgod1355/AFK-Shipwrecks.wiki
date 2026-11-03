@@ -209,7 +209,7 @@ To turn every highlight off, set the first two to Off and switch the third off.
 ## Dimmer
 
 **(2.5)** Darkens the game while nothing needs you, so it's easy to look away. Every "While" switch is off until you
-turn it on. It never dims while the boat is moving (only once it has stood still a few seconds), in danger, with the
+turn it on. It never dims while the boat is moving (only once it has stood still a few seconds), in danger, during the idle-logout warning, with the
 cargo hold or another window open, off your own boat, or while you're logged out or loading.
 
 - **While the crew salvage** *(off)*: while you stand idle and your crew salvage a wreck. It clears when they stop or
