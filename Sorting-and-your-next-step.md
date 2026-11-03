@@ -12,8 +12,8 @@ and outlines where to go next on deck. It never drops, alchs or moves anything f
 | Drop | red | Drop it |
 | Keep | sage (outline only) | Leave it; off unless you turn on **Box kept items** |
 
-**(2.5)** With **Box the last alch** on, the last copy of each alch item is boxed pink instead of green, so you
-can see which one to alch. With **Only the last alch** on, the earlier copies get no box at all, so only the pink
+**(2.5)** With **Box the last alch** on, the last copy of each alch item is boxed yellow instead of green, so you
+can see which one to alch. With **Only the last alch** on, the earlier copies get no box at all, so only the yellow
 ones show.
 
 ## What gets a box by itself
