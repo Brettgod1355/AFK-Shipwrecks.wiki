@@ -182,12 +182,12 @@ See [Sorting and your next step](Sorting-and-your-next-step).
 - **Shift-right-click to mark** *(on)*: the AFK Shipwrecks entry in an item's menu, while Shift is held, on
   your own boat.
 - **Box kept items** *(off)*: draw the keep box at all. Off leaves kept items plain so the rest stand out.
-- **Box the last alch** *(off)* **(2.5)**: box the last copy of each alch item in yellow instead of green: the one
+- **Box the last alch** *(off)*: box the last copy of each alch item in yellow instead of green: the one
   furthest along your inventory, left to right then top to bottom. An item you carry only one of is yellow too.
 - **Keep color**, **Deposit color**, **Alch color**, **Drop color**: sage, cyan, green and red by default.
-- **Only the last alch** *(off)* **(2.5)**: box only the last copy of each alch item, in yellow, and leave the earlier
+- **Only the last alch** *(off)*: box only the last copy of each alch item, in yellow, and leave the earlier
   copies with no box, so you see one box per item. Works with or without Box the last alch.
-- **Last alch color** *(yellow)* **(2.5)**: the box on the last copy of each alch item, with Box the last alch on.
+- **Last alch color** *(yellow)*: the box on the last copy of each alch item, with Box the last alch on.
 - **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
 
 ## Next step highlights
@@ -208,7 +208,7 @@ To turn every highlight off, set the first two to Off and switch the third off.
 
 ## Dimmer
 
-**(2.5)** Darkens the game while nothing needs you, so it's easy to look away. Every "While" switch is off until you
+Darkens the game while nothing needs you, so it's easy to look away. Every "While" switch is off until you
 turn it on. It never dims while the boat is moving (only once it has stood still a few seconds), in danger, during the idle-logout warning, with the
 cargo hold or another window open, off your own boat, or while you're logged out or loading.
 

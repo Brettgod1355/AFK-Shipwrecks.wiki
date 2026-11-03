@@ -11,11 +11,7 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Working on
 
-**2.5**, being built:
-
-- **A dimmer** that darkens the game while your crew salvage or you wait for a wreck. Off until you turn it on.
-- **Box the last alch:** the last copy of each alch item in your inventory gets a yellow box instead of green, or,
-  with Only the last alch, the only box. Yellow is a setting too. Off until you turn it on.
+Nothing being built right now. The next version's changes will show up here as they're made.
 
 ## Thinking about
 
