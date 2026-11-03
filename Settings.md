@@ -220,8 +220,9 @@ cargo hold or another window open, off your own boat, or while you're logged out
   **Sorting: undim early** *(0 s)* clears it that many seconds before sorting is estimated to end.
 - **Undim on alerts** *(on)*: clear while one of this plugin's banners is up, and for 10 seconds after any of its
   alerts that is switched on (not the waiting-for-a-wreck one, which is what While no wreck is up dims for).
-- **Undim when inventory full** *(off)*: clear whenever your inventory is full, except while sorting, even with the
-  crew still salvaging.
+- **Undim when inventory full** *(off)*: clear when your own hook fills your inventory, even with the crew still
+  salvaging. Salvage you take out of the cargo hold to sort doesn't count, and sorting itself stays dimmed with
+  While you sort.
 - **Dimmer color** *(half see-through black)*: the picker's alpha slider sets how dark.
 - **Dimmer covers** *(Game view)*: **Game view** darkens the game world only; the chat box, sidebar and open windows
   stay bright. **All but chat** darkens those too, except the chat box. **Everything** darkens the whole game. The
