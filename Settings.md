@@ -38,8 +38,7 @@ The panel at the top of the game. See [The overlay](The-overlay).
 
 ## Cargo hold
 
-**(2.4)** The count written on the cargo hold. In 2.3.1, Count on the hold is under Overlay and the rest isn't there
-yet. Your Count on the hold choice carries over.
+The count written on the cargo hold. Count on the hold was under Overlay before 2.4; your choice carried over.
 
 - **Count on the hold** *(on)*: writes the count on the cargo hold itself, in the middle of the hold, whenever you're on
   your own boat. Turn it off if you'd rather keep the deck clean.
@@ -183,7 +182,12 @@ See [Sorting and your next step](Sorting-and-your-next-step).
 - **Shift-right-click to mark** *(on)*: the AFK Shipwrecks entry in an item's menu, while Shift is held, on
   your own boat.
 - **Box kept items** *(off)*: draw the keep box at all. Off leaves kept items plain so the rest stand out.
+- **Box the last alch** *(off)* **(2.5)**: box the last copy of each alch item in pink instead of green: the one
+  furthest along your inventory, left to right then top to bottom. An item you carry only one of is pink too.
 - **Keep color**, **Deposit color**, **Alch color**, **Drop color**: sage, cyan, green and red by default.
+- **Only the last alch** *(off)* **(2.5)**: box only the last copy of each alch item, in pink, and leave the earlier
+  copies with no box, so you see one box per item. Works with or without Box the last alch.
+- **Last alch color** *(pink)* **(2.5)**: the box on the last copy of each alch item, with Box the last alch on.
 - **Box salvage in the hold** *(on)*: while the hold is open, box the salvage inside so it's easy to click.
 
 ## Next step highlights
@@ -202,11 +206,34 @@ To turn every highlight off, set the first two to Off and switch the third off.
   from the reminder on, or as soon as you start sorting after leaving the hook. Turn off once you know
   the way by heart. Called "Show where to click for an empty hook" before 2.3.
 
+## Dimmer
+
+**(2.5)** Darkens the game while nothing needs you, so it's easy to look away. Every "While" switch is off until you
+turn it on. It never dims while the boat is moving (only once it has stood still a few seconds), in danger, with the
+cargo hold or another window open, off your own boat, or while you're logged out or loading.
+
+- **While the crew salvage** *(off)*: while you stand idle and your crew salvage a wreck. It clears when they stop or
+  stall, or when the hold reaches **Crew: undim at** *(100%)*.
+- **While no wreck is up** *(off)*: while you wait at a salvaging spot with no wreck up, idle or at a hook. It clears
+  when a wreck rises, even one above your level.
+- **While you salvage** *(off)*, **While you sort** *(off)*: while you work a hook or the station yourself.
+  **Sorting: undim early** *(0 s)* clears it that many seconds before sorting is estimated to end.
+- **Undim on alerts** *(on)*: clear while one of this plugin's banners is up, and for 10 seconds after any of its
+  alerts that is switched on (not the waiting-for-a-wreck one, which is what While no wreck is up dims for).
+- **Undim when inventory full** *(off)*: clear whenever your inventory is full, except while sorting, even with the
+  crew still salvaging.
+- **Dimmer color** *(half see-through black)*: the picker's alpha slider sets how dark.
+- **Dimmer covers** *(Game view)*: **Game view** darkens the game world only; the chat box, sidebar and open windows
+  stay bright. **All but chat** darkens those too, except the chat box. **Everything** darkens the whole game. The
+  plugin's own banners stay bright in all three.
+
+The idea and the first version are trippy22's.
+
 ## Chat messages
 
-**(2.4)** The plugin's own lines in the chat box. In 2.3.1, Say when updated sits on its own at the very bottom.
+The plugin's own lines in the chat box. Before 2.4, Say when updated sat on its own at the very bottom.
 
 - **Say when updated** *(on)*: one line in chat the first time you log in after an update, saying what's new.
-- **Plugin conflicts** *(on)* **(2.4)**: once each login, the first time you're on your boat at a salvaging spot,
+- **Plugin conflicts** *(on)*: once each login, the first time you're on your boat at a salvaging spot,
   when the Sailing plugin shows the same things (its cargo hold count or its wreck outlines), one line says which of
   its settings to turn off to see only AFK Shipwrecks'. See [Using it with other plugins](Using-it-with-other-plugins).

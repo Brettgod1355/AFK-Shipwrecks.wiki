@@ -12,6 +12,10 @@ and outlines where to go next on deck. It never drops, alchs or moves anything f
 | Drop | red | Drop it |
 | Keep | sage (outline only) | Leave it; off unless you turn on **Box kept items** |
 
+**(2.5)** With **Box the last alch** on, the last copy of each alch item is boxed pink instead of green, so you
+can see which one to alch. With **Only the last alch** on, the earlier copies get no box at all, so only the pink
+ones show.
+
 ## What gets a box by itself
 
 With nothing marked, only two kinds of item get a box:
@@ -78,7 +82,8 @@ Keep boxes never hold a step back. It's all just outlines; you do every click.
 ## Settings
 
 Inventory sorting: Box inventory items; Show boxes (where); Alch from; GE beats alch by;
-Shift-right-click to mark; Box kept items; Box salvage in the hold; the four colors. See
+Shift-right-click to mark; Box kept items; Box the last alch, Only the last alch and Last alch color (2.5);
+Box salvage in the hold; the four colors. See
 [Settings](Settings#inventory-sorting).
 
 Next step highlights: Salvage highlight; Hook highlight; Empty hook crew highlight. Set
