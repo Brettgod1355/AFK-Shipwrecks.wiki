@@ -41,8 +41,9 @@ The Docks block names two:
 - **The nearest dock you can use:** each of the 61 docks carries the Sailing level (not boostable) and quest it
   needs, from the wiki. A nearer dock you don't qualify for yet is named with what it needs.
 - **The nearest where your crew bank the hold:** one with a bank deposit box, where your first crewmate banks
-  the hold's contents as you step off (21 of the 61), or the bank boat in the Barracuda Belt, which you bank at
-  from your own deck. Left out when the dock you can use is itself one of these.
+  the hold's contents as you step off (21 of the 61). Left out when the dock you can use is itself one of these.
+  **(2.5.1)** The bank boat in the Barracuda Belt is no longer named here: it banks your own items, not the
+  hold (in 2.5 it was listed by mistake).
 
 Each has its distance and its own Map and Route buttons. Afloat, distances are by sea; ashore, as the crow
 flies, since you'd walk. Some things the client can't see (a first visit to Kourend or Varlamore, the items

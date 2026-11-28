@@ -11,7 +11,10 @@ or ask on [Discord](https://discord.gg/c85DK83jWx).
 
 ## Working on
 
-Nothing being built right now. The next version's changes will show up here as they're made.
+**2.5.1**, being tested now:
+
+- **The bank boat is no longer named as a place to bank the hold.** It banks your own items, not the hold, so
+  near it the sidebar now names the nearest dock where your crew bank the hold, such as Deepfin Point.
 
 ## Thinking about
 
